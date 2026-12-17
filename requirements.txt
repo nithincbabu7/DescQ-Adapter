@@ -1,0 +1,33 @@
+# Torch is installed separately, see install.sh
+transformers==5.8.1
+accelerate
+sentencepiece
+sentence-transformers==6.3.0
+av==17.0.0
+qwen-vl-utils==0.0.14
+numpy==1.26.4
+pandas
+scipy
+scikit-learn
+tqdm
+tensorboard
+pillow
+decord
+timm==0.4.12
+einops
+opencv-python-headless==4.10.0.84
+openpyxl
+wandb
+# Imported by MA-LMM (LAVIS)
+fairscale==0.4.4
+omegaconf
+iopath
+webdataset
+ftfy
+contexttimer
+packaging
+pycocotools
+pycocoevalcap
+scikit-image
+imageio[ffmpeg]
+setuptools<81

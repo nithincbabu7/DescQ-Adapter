@@ -1,0 +1,51 @@
+v,prompt,source,gt_visual_quality,gt_temporal_consistency,gt_dynamic_degree,gt_text_to_video_alignment,gt_factual_consistency
+train/videos_real/p111053.mp4,"Two men are having a conversation in a kitchen, one of them is wearing a yellow shirt and the other is wearing a white shirt.",real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/7000372.mp4,"Imran Khan addressing a large gathering, his voice resonating with passion and determination.  ",annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/5001351.mp4,mysterious masked man telling a story  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/1003740.mp4,create cinematic video where woman in picture is crying out for help in tears  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/4000272.mp4,Great Wall of China damaged with excavator  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0,0.6666666666666666
+train/videos_annotated/3006012.mp4,3d animation young lady with blue eyes walking on the road  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/3004588.mp4,Destruction of rocks to fine sand in the prehistoric period  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/8003703.mp4,Poor little boy poorly dressed in a room overlooking the garden and beautiful  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/3003727.mp4,a robot flying in a morden city in 2080  ,annotated,0.3333333333333333,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/4000060.mp4,A beach  Message: nocs (Font: MODERN)  ,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/7003451.mp4,an old footage of an apple with human face  ,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.0,0.0
+train/videos_annotated/5000528.mp4,"man jumping in cold plunge in the winter, hyperrealistic movie scene  ",annotated,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.0
+train/videos_annotated/3004488.mp4,"a dramatic action shot of a JEDI fighting a SITH LORD with lightsabers in an ominous space station, eerie, intense, in the style of Lucas Films, cinematic, hyperreal, photorealisic, award winning sci fi theatrical movie by George Lucas, 8k IMAX, vfx by weta digital, high coherence, clean lines, realistic lighting, volumetrics, unreal engine",annotated,0.3333333333333333,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_real/p109134.mp4,A person holding a piece of paper on top of a cutting mat.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_real/p107563.mp4,The person is using a crop-a-dile machine to make holes in a piece of fabric.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/3004323.mp4,using the image create an AI version  with the person moving closer to the screen waving for 3 seconds and then turning away from screen  ,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_real/p104040.mp4,A person is holding a white bowl full of blue berries in their hands.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/1006956.mp4,a christian Cross and dandelions in front of an American flag in the middle of a mind  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/6003578.mp4,youtube intro vedio for cartoon channel  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/4000518.mp4,I want a section of Zaha Hadid style architecture  ,annotated,0.6666666666666666,0.0,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/0000758.mp4,The tiger is completely in the form of a computer system unit.  ,annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.0
+train/videos_annotated/8000354.mp4,"2 childrens are studying in the classroom, 3d animated and 4k resolution, use vibrant colours  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/2003422.mp4,"The church is burned down, camera zooms in from far to near, 3:4, 4k  ",annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/3002981.mp4,a baby girl screaming and laughing really cute but really crazy but super cute  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/6002298.mp4,anime cat girl with black hair and tattoos waving hello  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/0005323.mp4,"Bustling city night, street, rain, the girl slowly move forward  ",annotated,0.0,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/2000561.mp4,"Caeser augustus giving a speach at the roman senate,High quality, high quality face,symmetrical face,sunlight  ",annotated,0.6666666666666666,0.6666666666666666,0.0,0.6666666666666666,0.6666666666666666
+train/videos_annotated/7002531.mp4,a rooster fly form under the tree  ,annotated,0.3333333333333333,0.0,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/2001456.mp4,white flowing clothe with the winds with dark small ink spot dropping  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/0003916.mp4,"female hands typing on computer keyboard, passwords disappear on computer display, cinematic, drama  ",annotated,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.3333333333333333
+train/videos_real/p008997.mp4,"the lady goes to the window, then leaves.",real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/3000853.mp4,"soldiers pushing tank out of muddy forest, snowy realistic  ",annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/1004624.mp4,woman running  Message: fun (Font: MODERN)  ,annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/1000327.mp4,Old woman giving a interview on the street.  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_real/p106357.mp4,Soldiers in uniform are walking towards a large military aircraft on a runway.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/3000657.mp4,A cartoon panda gives New Year presents to everyone  ,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/1002967.mp4,"a golf course in the fall, anime style, slow camera pan left to right, mild wing  ",annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/3001094.mp4,"The ship is approaching a nearby planet, and we begin to see its contours through the shimmering air.  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_real/p109531.mp4,A photo of two men fighting in a boxing ring.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/8000191.mp4,cooking restaurant zoom out  Message: Hogar Gallego (Font: MODERN)  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.0,0.0
+train/videos_annotated/6000917.mp4,"a cheetah walking in the ghetto, High light reflection, Lens flare  ",annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_real/p009723.mp4,boy in red moves his hand vigorously,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/2003103.mp4,How about we have a race?  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/8000296.mp4,the qubit should rotate in 360 degree  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/1002250.mp4,boy painting his bedroom dark blue.  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/3003888.mp4,a beautiful african american lady smiling and typing on a computer on a couch with a coffee besides her  ,annotated,0.3333333333333333,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/7001372.mp4,a  video of hot soup with mushroom on a wooden table  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0,0.6666666666666666
+train/videos_annotated/3003068.mp4,Eiffel Tower melting into a puddle of nothingness  ,annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.0,0.3333333333333333
+train/videos_annotated/4001007.mp4,"John Deere Tractors, harvest, farmland, open fields, 4k  Message: RDO (Font: MODERN)  ",annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/4000974.mp4,maria the most beautiful sound i ever heard  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.6666666666666666

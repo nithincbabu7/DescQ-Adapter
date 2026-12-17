@@ -1,0 +1,51 @@
+v,prompt,source,gt_visual_quality,gt_temporal_consistency,gt_dynamic_degree,gt_text_to_video_alignment,gt_factual_consistency
+train/videos_annotated/6001103.mp4,"A display show of beautiful female models.  Cyberpunk, scifi 1990s film  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/1002072.mp4,A hole in side the tree  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/4000488.mp4,"A LOGO design containing Z and G, with the blue sky as the background, has a sense of future technology and highlights the Z and G.  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0,0.6666666666666666
+train/videos_annotated/3006415.mp4,"Natural Movement, Glowing Neon Colors, Vibrant, RGB, Tropical Floral, Psychedelic, Realistic, 3D Render, Minimalistic, Holographic, Dystopian, Futuristic, Clean Line Work  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/3002491.mp4,female astronaunt preparing for a sopace mission with crew  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/1004890.mp4,"Two boys walking down a sunny street, one holding a wallet. 4k ultra  ",annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/1002523.mp4,The astrologer is reading the future with a glowing magic ball. dark background color background. Two hands touching the magic ball and mouth said  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.0,0.0
+train/videos_annotated/3005772.mp4,"One sunny morning, a curious young girl named Maya set off on an adventure  ",annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/7001853.mp4,Dagestani fights Conor Magregor without hands  ,annotated,0.3333333333333333,0.0,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/1002679.mp4,"a shadow taking form in a haunted house, anime art, aspect ratio 16:9  ",annotated,0.0,0.0,0.6666666666666666,0.0,0.0
+train/videos_annotated/7001315.mp4,"four different bedrooms, with four different locations and design interior  ",annotated,0.6666666666666666,0.6666666666666666,0.0,0.0,0.3333333333333333
+train/videos_annotated/3000937.mp4,"In the quiet town of Willowbrook, a nuclear power plant stood as a silent sentinel.  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_real/p009506.mp4,the camera zooms out from the djs.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/3003771.mp4,"the planet Mars turns into a green planet with seas, seen from space  ",annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/3001795.mp4,"Traditional Chinese landscape painting, spring, peach blossoms, flying swallows, flowing water, wooden bridge, children.  ",annotated,0.3333333333333333,0.6666666666666666,0.0,0.6666666666666666,0.6666666666666666
+train/videos_real/p009526.mp4,we zoom into the man on stage,real,1.0,1.0,1.0,1.0,1.0
+train/videos_real/p104055.mp4,A close up of a person's hand touching a wall switch.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/0001007.mp4,"a storm in hyper quality, high quality details  ",annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666
+train/videos_annotated/8002735.mp4,a sprinter running a 100m in a white and yellow suit  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/0000228.mp4,Animated  10 min long horror story in english  ,annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.3333333333333333,0.6666666666666666
+train/videos_real/p108077.mp4,A young woman is sitting in front of the camera and talking to the viewer.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/s000099.mp4,"Native Foreign is an Emmy-nominated creative agency from Los Angeles, California specializing in brand storytelling, motion and title design, and generative AI workflows. Co-Founder Nik Kleverov, who is using Sora “to visualize concepts and rapidly iterate on creative for brand partners,” suggests that budgetary restraints no longer have to entirely shape the narrative of creativity. “I’m one of those creatives that thinks in motion, so when I’m in Sora it really feels like I can bring any idea to life.”",annotated,1.0,1.0,1.0,0.0,1.0
+train/videos_annotated/2000531.mp4,mother and daughter walking into shoe store on a bright and sunny day. very colorful  ,annotated,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.3333333333333333,0.6666666666666666
+train/videos_annotated/5000982.mp4,Oona Puffin (from Puffin Rock) in Real Life  ,annotated,0.3333333333333333,0.6666666666666666,0.0,0.0,0.3333333333333333
+train/videos_real/p102502.mp4,"It is a group of people standing on the side of a road, watching a car race.",real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/0001824.mp4,The Earth is visible from space and all the seas on Earth have turned into coffee.  ,annotated,0.3333333333333333,0.6666666666666666,0.0,0.0,0.6666666666666666
+train/videos_annotated/7000745.mp4,a man eating yellow submarine under water  ,annotated,0.6666666666666666,0.0,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/3001380.mp4,a team of scientists aboard the Sun Observation and Research Satellite (SORS)  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/3002471.mp4,a beatifull village at night time  ,annotated,0.3333333333333333,0.6666666666666666,0.0,0.6666666666666666,0.6666666666666666
+train/videos_annotated/1001515.mp4,"man running towards the door, arms out in front of him, panic  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/0006594.mp4,jumping dolphins into the water 3rd high quality image  ,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/6000424.mp4,"fast paced grime music video set in a gritty housing estate in London in 1999, rainy, architecture, dark grimey street, dynamic lighting, cinematic, ultra realistic, highly detailed, apartment  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/1000615.mp4,"a cyborg Indian man walking on the street of old Bombay, 1997, Kodachrome 25, 8k  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/3004805.mp4,"Rocks, leaves , stones and props are flying through the air and eyes blings  ",annotated,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0,0.6666666666666666
+train/videos_annotated/1001292.mp4,sauges and french fries being trhown by the air  ,annotated,0.0,0.0,0.6666666666666666,0.0,0.0
+train/videos_annotated/3006892.mp4,"Craft a story about a character who finds an old journal on a rainy day, leading them on a journey through memories and melodies.  ",annotated,0.3333333333333333,0.6666666666666666,0.0,0.0,0.0
+train/videos_real/p101578.mp4,A young girl decorating a dessert on a plate.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/0002291.mp4,samurai are driving across the field in a big car chasing a huge elephant  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/2000183.mp4,"Crow eating bread in garden, hen asa video, in 3D animation  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/2005753.mp4,"Frozen Elsa, Disney Movie Poster Design, With the Crown Snowing,Inspired by Disney, Glowing Effect, Detail Shot, ECU, Cheong Sam, Long Skirt, Cowboy Shot, High Detail,Unreal Engine.  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/1001969.mp4,a vibratingalarm clock with vibrating and shaking bells  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/4001339.mp4,camera on ground in deep forest  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/1003214.mp4,a magic portal opens in the French Quarter  ,annotated,0.3333333333333333,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/7000027.mp4,MAN WORKING IN THE SOYBEAN FIELD UFO IN THE SKY  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/7002659.mp4,macro zoom in of a flower  ,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/7004343.mp4,"standing in a group, breathing heavy  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/6001684.mp4,"a couple is sitting in a room, at night, candles on a table  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.0,0.0
+train/videos_annotated/0000197.mp4,"jumping and landing, motion, 4k, cinematic  ",annotated,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/2004773.mp4,machine learning  Message: software in jungle (Font: MODERN)  ,annotated,0.6666666666666666,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.6666666666666666
+train/videos_annotated/1004463.mp4,"Sammy listened intently, and they laughed together as they shared tales of their own forest friends.moving  ",annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0

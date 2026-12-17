@@ -1,0 +1,4 @@
+TODO(authors): choose a license for the DescQ-Adapter code.
+
+Third-party code keeps its own license: MA-LMM/LICENSE (MIT; LAVIS files are BSD-3-Clause),
+QualiVision/LICENSE (MIT), and models/qwen3_vl_reranker.py (Apache-2.0, from Qwen3-VL-Embedding).

@@ -1,0 +1,51 @@
+v,prompt,source,gt_visual_quality,gt_temporal_consistency,gt_dynamic_degree,gt_text_to_video_alignment,gt_factual_consistency
+train/videos_annotated/1006832.mp4,high speed bike on the sky and gold coins are raining down  ,annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/4001597.mp4,a man contemplating the virtual light projection of the globe that rotates on its axis rapidly  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/0006172.mp4,"WW2 War lake foggy lake, doomcore, nightmarecore, canon film grain, harsh lighting, 1970s film quality, 1970s film grain  ",annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.3333333333333333
+train/videos_real/p102378.mp4,Two images of a man and a woman in the snow.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_real/p003138.mp4,panda on the right is shown by itself.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/3000654.mp4,fans walking outside of fenway park on a sunny day  ,annotated,0.3333333333333333,0.0,0.6666666666666666,0.0,0.0
+train/videos_annotated/2004285.mp4,"A cat wearing an exquisite gown and regally holding a necklace mimics a fashion runway walk, demonstrating a unique taste in feline fashion.  ",annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/7000803.mp4,infinity pool luxury resort in mexico  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/7001584.mp4,"An image of Emily standing alone on the balcony of her mansion, staring at the city lights.  ",annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_real/p107955.mp4,"There is a book with the title ""this is my journey"" and it has a green cover.",real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/4004074.mp4,"A farm in which there is a farmer and a house in it, that too with a cow.  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/8000864.mp4,hand and chisel and hammer making the earth  ,annotated,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.3333333333333333
+train/videos_annotated/0002187.mp4,three people in a boat in the sea  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/1000980.mp4,three people laughing and pointing forward  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/2005116.mp4,"long shot of small hilly town with cars on the road. Busy street, churches around.  ",annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.3333333333333333
+train/videos_annotated/2000940.mp4,"a beautiful  alia Bhatt  walking  in time square  , wearing  black dress  , at night  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/6000928.mp4,abandoned car factory，A zombie is crawling  ,annotated,0.0,0.6666666666666666,0.3333333333333333,0.0,0.0
+train/videos_annotated/7000849.mp4,"Create a war atmosphere in the Middle Ages, no blurry,no deform,no distort,no ugly, no warp  ",annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/3001549.mp4,a closeup high resolution demonstration of a CPU  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/3000702.mp4,"the sunlight, golden calf magical powers began to shine even brighter.  ",annotated,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666
+train/videos_annotated/2002040.mp4,"3d  image of Moana and Maui leaving the cave, with Moana reflecting on their adventure and feeling grateful for her newfound friend.  ",annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/2000931.mp4,Canted Angle Rome julius caeser entered the city after defeating Galliae  ,annotated,0.6666666666666666,0.6666666666666666,0.0,0.6666666666666666,0.6666666666666666
+train/videos_annotated/8001751.mp4,camera zooms into the center of the jellyfish  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/6004220.mp4,"droneview timelapse video of bridge from New York, boats on the ocean fastly moving and wandering around, the cars on the bridge moving very fast, new york buildings on the background, skies moving very fast  ",annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/6000104.mp4,multiple crt tvs on a table  ,annotated,0.0,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/4003552.mp4,a women Walking no the beach in landscape  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/0002615.mp4,A bag of money fell on the magician  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/8002695.mp4,long line of individuals is bound by chains  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/6000245.mp4,"pirate steering ship, storm, night, lighting, waves, yelling  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/0003923.mp4,ultra detailed human in a desert  ,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/2001781.mp4,creater a 4k chocolate bar image with white background  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/5001721.mp4,"man smiling and waving good bye to the camera, gif, kind, wide shot  ",annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/7004976.mp4,The man eats the air con  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/4002124.mp4,jellyfish dancing deep water blue ocean realistic  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/4003391.mp4,create a building what is on fire  ,annotated,0.3333333333333333,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/6000227.mp4,Zinbad walking through mid evil dungeon  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/9000506.mp4,a tie,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/3001118.mp4,music fly out from glasses cup  ,annotated,0.3333333333333333,0.0,0.6666666666666666,0.0,0.0
+train/videos_annotated/4002418.mp4,one young woman who is pregnant in front of the mirror  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_real/p004457.mp4,man is talking then moves to the right,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/2003677.mp4,He saw the interconnectedness of all life and understood the impermanent nature of things.  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/1000489.mp4,"moving, animation, cinematic  high wind speed  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/6000728.mp4,Create a image which have a cherecter like anime in black shirt  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.0,0.0
+train/videos_annotated/2000586.mp4,"Children swinging on swings in the park, sliding down the slide, playing games, long shot,  3D animation  ",annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/1003551.mp4,"Tractor Square Dancing:  Drivers maneuver their tractors with precision, forming patterns and sequences that mimic traditional square dancing moves.  ",annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/6000635.mp4,DRIVING A CAR THROUGH GERMANY COKPIT VIEW AT NIGHT IN THE RAIN  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.0,0.0
+train/videos_annotated/0005625.mp4,"Young woman wearing short minimalistic red dress walking in the evening  in Moscow city. Summer, 18:00. Video Resolution: 4K. Hyperrealistic, High detailisation  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/1001582.mp4,a leaf floating down a river  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.0,0.0
+train/videos_annotated/1000195.mp4,Create a picture of a panda  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/1001599.mp4,"They encouraged him to always act with kindness and compassion, reminding him that even the smallest acts of love could make a big difference.  ",annotated,0.0,0.0,0.6666666666666666,0.0,0.0

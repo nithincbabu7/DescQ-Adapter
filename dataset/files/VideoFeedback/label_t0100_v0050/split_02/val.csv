@@ -1,0 +1,54 @@
+v,prompt,source,gt_visual_quality,gt_temporal_consistency,gt_dynamic_degree,gt_text_to_video_alignment,gt_factual_consistency
+train/videos_annotated/7004155.mp4,"Wivi and Pi wake up in their charming house, each with their own magical morning routine. Wivi adjusts her magic hat, while Pi does some naughty tricks with carrots.  ",annotated,0.6666666666666666,0.0,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/6003430.mp4,Hyper real photo of this picture  ,annotated,0.0,0.0,0.6666666666666666,0.0,0.0
+train/videos_annotated/2001085.mp4,"luciano pavarotti play miserere song,black background,unreal engine,high angle sot from above  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/1001034.mp4,Dark and gloomy endless field. In black and white. Aspect Ratio 1:1  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/6003578.mp4,youtube intro vedio for cartoon channel  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_real/p110346.mp4,A group of people are waiting in an airport terminal and interacting with each other.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/4004712.mp4,"a dark night in the city with a starry sky, movement  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/9000370.mp4,a motorcycle accelerating to gain speed,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/8001115.mp4,"By saving his life with his wisdom, he inspired Galav to seek refuge with Maharaja Yayati, the lord of Pratisthanpur situated at Jud, the confluence of Ganga and Yamuna, to achieve his desired goal.  ",annotated,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0,0.0
+train/videos_annotated/0000226.mp4,The city of Athens Greece with Parthenon night shot and a pterodactyl flying in the sky animation photorealistic cinematic epic shot  ,annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.3333333333333333
+train/videos_annotated/7000417.mp4,"a 10 years old boy crying in front of a destroyed building, war scenes at background  ",annotated,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.3333333333333333,0.6666666666666666
+train/videos_annotated/4001547.mp4,"Create a heartwarming scene of Piko wearing a Santa hat, looking absolutely adorable, with a focus on the joy in his eyes.  ",annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/2000992.mp4,"move your head, blink your eyes and see a lot of movement  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/4004173.mp4,the full moon shining down on the countryside  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_real/p103620.mp4,A bearded man in a orange turban is sitting next to an elderly person who is lying on a bed.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/4002346.mp4,a flying goat  with a man riding it  ,annotated,0.3333333333333333,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/0005030.mp4,football players from fakel voronezh team  Message: Alexey Nekrasov (Font: MODERN)  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/1004041.mp4,cinematic view of boats floating down the river  ,annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_real/p105100.mp4,A close up view of the underside of a truck.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/6004707.mp4,"anatomic heart, rose, floral, gothic,  tree branch brown, trending on artstation, sharp focus, studio photo, intricate details, highly detailed, by greg rutkowski  ",annotated,0.0,0.6666666666666666,0.0,0.0,0.0
+train/videos_annotated/0002826.mp4,"generation of a cartoon about a beaver,  cinematic light  ",annotated,0.6666666666666666,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666
+train/videos_annotated/9000589.mp4,an orange clock,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/8003471.mp4,"A mountain ash grew along the road.
+
+She grew up by accident, illegally, nestled on the side of the road, near a high wooden fence.  
+In the style of old anime, pencil drawing, black and white  ",annotated,0.3333333333333333,0.0,0.6666666666666666,0.0,0.0
+train/videos_real/p111718.mp4,A person is holding a sunflower plush toy.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/9000198.mp4,"a skateboard on the top of a surfboard, front view",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/8000687.mp4,cars driving passed westminister abbey in london  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/5000030.mp4,"kolkata market openning in morning, shopkeepers discussing among them.  ",annotated,0.6666666666666666,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/s000255.mp4,Cinematic trailer for a group of adventurous puppies exploring ruins in the sky,annotated,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/6002718.mp4,"man standing, fire burning, camera moving.  ",annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/6001431.mp4,"a groom and a bride exchanging garland at stage in north indian traditional wedding, animated, high resolution, hd, 1080p  ",annotated,0.0,0.0,0.6666666666666666,0.0,0.0
+train/videos_annotated/1001027.mp4,girl wearing a hoodie sitting at a table taking pills  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/6000553.mp4,A hare and a tortoise lived side by side in a forest. The two were also very friendly. But it is not that there were no quarrels at times. There were many.  ,annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_real/p108657.mp4,A woman sitting on a chair with her hands folded in front of her.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/3001725.mp4,"a 7 year old bright color boy and a white cat in front of a small home in a village  near the jungle ,  looks like  painted image  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/1002987.mp4,Chinese herbal medicine  Message: Happiness TCM (Font: MODERN)  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/3002951.mp4,Examine how Cristiano Ronaldo values team success over individual awards  ,annotated,0.3333333333333333,0.0,0.6666666666666666,0.0,0.0
+train/videos_annotated/3002449.mp4,a girl in beach in a bikini of white colour in a yellow background  ,annotated,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.3333333333333333
+train/videos_annotated/0002141.mp4,Bosotn Roxbury Residential street cars driving down the street  ,annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666
+train/videos_annotated/7001995.mp4,follow a girll in the forest  ,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/1002764.mp4,a eerie underground area full of twisting haunting tunnels  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/2002040.mp4,"3d  image of Moana and Maui leaving the cave, with Moana reflecting on their adventure and feeling grateful for her newfound friend.  ",annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/2003644.mp4,squirrel runs and jumps through the trees in the forest.8k  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/7000544.mp4,peacock ran back to the pond and begged it to change him back  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/2006662.mp4,"One day, a young sorceress named Lila arrived at the school  ",annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/6002179.mp4,add pink lighting coming off bottle  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/1006501.mp4,"a rock band playing in an nuclear bunker, front of massive crow. Flames, pa speakers, guitar drum.  ",annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/6004543.mp4,"anime girl in style of studio ghibli and greg rutkowski with blue hair blowing, anime cityscape background  ",annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/1001334.mp4,how and which emotions drive us in choosing our style in clothing  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/0001547.mp4,"In a cave pool, a large group of fish came out of the water, and people took boats to catch them!  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0,0.6666666666666666
+train/videos_annotated/2000524.mp4,"busy hospital, going operation theatre, cinematography, 16:9 ratio  ",annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666

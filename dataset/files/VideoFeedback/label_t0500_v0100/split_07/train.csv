@@ -1,0 +1,503 @@
+v,prompt,source,gt_visual_quality,gt_temporal_consistency,gt_dynamic_degree,gt_text_to_video_alignment,gt_factual_consistency
+train/videos_annotated/1002412.mp4,Plane in space flying around the earth  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/8000499.mp4,"digital light show, animate the lights, Burj khalifa style  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/3001794.mp4,"A gourmet party, cheers, many races, smiles, finely crafted,  ",annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/1005361.mp4,"7.	Click smart, click safe – think before you tap that link!  ",annotated,0.0,0.0,0.6666666666666666,0.0,0.0
+train/videos_annotated/7004226.mp4,giant travis scott at night time in las vegas with flashing lights wide shot from below  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/6001889.mp4,"ed sheeran loves his banana so much, 4k  ",annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/2004486.mp4,"depict a swimming pool with very beautiful lighting, high resolution, vertical garden  ",annotated,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666
+train/videos_annotated/3003739.mp4,ancient Roman teacher studying at a desk alone  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/2006047.mp4,"image to be included in a design magazine as a cover, leafed through by a moustachioed gentleman  ",annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/1005526.mp4,Moving the camera lens from far to near  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/2001154.mp4,"a servant of the king with a tray stands in front of the king, place Egypt, time 0 A.D., side view  ",annotated,0.6666666666666666,0.6666666666666666,0.0,0.6666666666666666,0.6666666666666666
+train/videos_annotated/6001331.mp4,"kwan im goddess, sitting on a lotus, flexing bicep muscles, 4k, hd, cinematic, sunset, wearing a qipao  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.0,0.0
+train/videos_real/p009098.mp4,you can see the cat with sunglasses on the girls shirt,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/0006181.mp4,"Iron Man and Batman are fighting, with Iron Man firing a laser attack.  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0,0.3333333333333333
+train/videos_annotated/s000760.mp4,No prompt,annotated,1.0,1.0,1.0,0.0,1.0
+train/videos_annotated/4002067.mp4,Jim Morrison rocking in The Stage  ,annotated,1.0,1.0,1.0,1.0,1.0
+train/videos_real/p104162.mp4,A man is lying on the ground with a bullet wound in his chest.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/2003151.mp4,"fireworkt, night sky, hyperrealistic  Message: AMAZING (Font: MODERN)  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/6002010.mp4,"style of Bernie Wrightson and Stephen Gammell and John Kenn, watercolors, black and white, swamp, dripping, infected, evil, faceless, ghost, wind, eyes  ",annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/4003902.mp4,Harry Potter speaks to Hermine in Hogwards  ,annotated,0.0,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/1001873.mp4,"create an image of a man in jason Voorhees, yet mask with firey flames in the back ground, holding an ax, ripped up clothing, and the name Aiden in glowing letters  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_real/p111783.mp4,The car is driving on a dark road at night with the headlights illuminating the road ahead.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/s000876.mp4,No prompt,annotated,1.0,1.0,1.0,0.0,1.0
+train/videos_annotated/7003663.mp4,His pilgrimage to Mecca not only showcased the wealth  ,annotated,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.6666666666666666
+train/videos_annotated/5001040.mp4,young mage named Elara found herself at a crossroads between fear and fascination  ,annotated,0.6666666666666666,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.3333333333333333
+train/videos_annotated/2002076.mp4,zoom in the shoes of a man wearing blue jeans and walking down the streets of a small evening town with a lots of cafes  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_real/p004715.mp4,the boy points to the left.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/0005948.mp4,show a Stone Age man with a smoking weed  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/s000078.mp4,"Paul Trillo is a multi-disciplinary artist, writer, and director whose work has earned accolades from outlets like Rolling Stone and The New Yorker. Paul has garnered 19 Vimeo Staff Picks, an honor given to the best short films hosted on Vimeo. “Working with Sora is the first time I’ve felt unchained as a filmmaker,” he states. “Not restricted by time, money, other people’s permission, I can ideate and experiment in bold and exciting ways.” His experimental videos reflect this approach. “Sora is at its most powerful when you’re not replicating the old but bringing to life new and impossible ideas we would have otherwise never had the opportunity to see.”",annotated,1.0,1.0,1.0,0.0,1.0
+train/videos_annotated/2002776.mp4,"a Fallen Angel is falling in the sky of a tornado, 8k, action shot, cinematic  ",annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/4001287.mp4,1920s top down silent film footage of people running around in a circle,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.0,0.6666666666666666
+train/videos_annotated/1004418.mp4,man in the club drinking vodka  ,annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/4002463.mp4,transform the image into sute animated character  ,annotated,0.6666666666666666,0.0,0.0,0.3333333333333333,0.0
+train/videos_annotated/1000618.mp4,photorealistic trippy violin turning into a piano turning into a saxophone.  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/1001643.mp4,"Show Milo teaching the animals about conserving water, with visuals of them collecting water responsibly and using it sparingly  ",annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/7001770.mp4,hundreds of monkeys swim in the stormy sea to an island called Opensea  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/1002522.mp4,Ozzy Osbourne as Green Goblin from Spider Man  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/4000577.mp4,"numbers 0, 1, 1, 2, 3, 5, 8,  ",annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/3000096.mp4,"Portuguese sailboat used at the time of the discovery of Brazil, 4k  ",annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/7003454.mp4,Craft an image where a neglected body grows tired of longing  ,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.0,0.0
+train/videos_annotated/1003542.mp4,action movie gun fight with muzzle flash  ,annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/6000130.mp4,The rise of artificial intelligence and how it will impact education  ,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.0,0.0
+train/videos_annotated/1005172.mp4,"cinematic. 
+schools in low income areas  ",annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/5000096.mp4,a apocalyptic scene and klaus schwab dressed as action figure is defending the world againt aliens  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/1000513.mp4,"Vibrant flowers of every color bloomed along the path, their petals glistening with dewdrops that glowed like tiny stars.  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/2006986.mp4,change the background to starty night  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/8000981.mp4,dancing skeleton wearing a top hat  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/0001943.mp4,Generate a video about software with a company logo with a cloud and a drop  ,annotated,0.3333333333333333,0.6666666666666666,0.0,0.0,0.6666666666666666
+train/videos_annotated/7001974.mp4,kitty in a park on grass rainy day  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/1001986.mp4,"beatiful girl with long hair, wearing a blue dress.  ",annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_real/p108130.mp4,Two young men are eating food together.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/2006247.mp4,"Tesla cars assemble line, with machines and robots, Elon mask is standing beside the machines, 3D animation  ",annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0,0.6666666666666666
+train/videos_annotated/9000137.mp4,A cute raccoon playing guitar in a boat on the ocean,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/1004060.mp4,They saw amazing sights and met interesting beings space  ,annotated,0.0,0.0,0.6666666666666666,0.0,0.0
+train/videos_real/p006507.mp4,guy in red jacket walks in front of screen,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/4002119.mp4,Mimi was a cute Super Deformed Character who lived in a realm where imagination knew no bounds  ,annotated,0.6666666666666666,0.0,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/1000577.mp4,"white muscular man  showing of his muscle like escanor of seven deadly sins anime in an Winter storm in mount everest, 4k , cinematic lighting , digital art , photorealistic  ",annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/7002936.mp4,"1с Gives fruit of the same, anime  ",annotated,0.3333333333333333,0.0,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/4002420.mp4,"Mustafa Sallallallahu Tasleem and Harish Trivedi, as they draw an analogy between human greed and the coexistence of hungry wolves and goats. Craft a composition that explores the profound message embedded within their words. Reflect on the notion that the insatiable desire for wealth can be as destructive as hungry predators among innocent goats.  ",annotated,0.3333333333333333,0.0,0.6666666666666666,0.0,0.0
+train/videos_annotated/6003124.mp4,"This year, their hearts were especially focused on bringing joy to the less fortunate.  ",annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/5001835.mp4,"scientist and researchers searching immortality, cinematic, cinematic shot, High definition, HD, high quality, 8K.  ",annotated,0.6666666666666666,0.6666666666666666,0.0,0.0,0.0
+train/videos_annotated/2005599.mp4,pudge from dota 2 fights with chen  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.0,0.3333333333333333
+train/videos_annotated/2002794.mp4,"A man with black hair, adorned in a black top, is captured in a striking black and white portrait style running down the street. This image exudes a raw, potent aura reminiscent of celebrity portraits, characterized by its textural intensity and sharp angles.  ",annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/0006581.mp4,write the word tehnopark in graffiti style  ,annotated,0.3333333333333333,0.6666666666666666,0.0,0.3333333333333333,0.6666666666666666
+train/videos_annotated/7001475.mp4,and salinity of the waters of these two oceans  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/1005498.mp4,"castle interior, 80s, romantic, music video, cinematic  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/1005080.mp4,: dog living as human being in a happy home  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/6000947.mp4,woman is happy is walking forward the scenery moves backwards.  ,annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/1002817.mp4,a roast duck in heavy snow  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/8000046.mp4,a movie trailer for a blockbuster about the Soviet Union  ,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/6002435.mp4,disney style male and female groups playing k pop dances  ,annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/1000305.mp4,man in a black cloked playing electric guitar in a moonlight  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/0006067.mp4,"The intelligent machines in the city suddenly go out of control and launch attacks on humans, causing chaos and panic.  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.0,0.6666666666666666
+train/videos_annotated/8003539.mp4,a beautiful girl in a bikini is bathing in the sea on the Italian coast  ,annotated,0.0,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_real/p111113.mp4,A table with several tarot cards and a lit candle.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/3002062.mp4,"Picturesque landscape unfolds outside the window, Circular movement, showing the landscape outside the window  ",annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_real/p106908.mp4,A person is using tile adhesive to lay tiles on a floor.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_real/p102965.mp4,A car driving down a road with trees in the background.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/3000880.mp4,"elephant, war, soldiers attacking, elephant attack, indian, smoke, particles, bollywood, medieval fantasy  ",annotated,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666
+train/videos_annotated/1003220.mp4,a black and white 1930’s film with horror vibes about the ancient advanced kingdom by the Nile river.  ,annotated,0.0,0.0,0.6666666666666666,0.0,0.0
+train/videos_annotated/0005390.mp4,a spaceship is flying near jupier while facing meteor rains.  ,annotated,0.6666666666666666,0.6666666666666666,0.0,0.3333333333333333,0.6666666666666666
+train/videos_real/p000932.mp4,"Man in grey shirt, black shorts, and black shoes walks left across the video.",real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/5000250.mp4,a man bitten by spider and becomes a spiderman. Then his love story  ,annotated,0.3333333333333333,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/2003829.mp4,"army of knights in red blue and yelow armor in the battle. The knights are mounted on lions, and out of their mouths came fire, smoke and sulfur. panoramic view  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/6001155.mp4,a car is drving in the street  Message: dog (Font: MODERN)  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/2001819.mp4,A sage arriving at a humble home in the moonlight.  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/6000153.mp4,Fairy Tale Corner magical book 3d animation  ,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/2000375.mp4,camera zooming into an eye of man then zoom further into blood vessels in the eye then further zooming into blood vessals turns into roads of a city from drone point of view  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.0,0.3333333333333333
+train/videos_annotated/4001101.mp4,a college girl is typing in front of a computer  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/4001328.mp4,"Keanu Reeves GTA graphics cover art, ultradetailed, ultrarealistic, unreal engine, octane render.  ",annotated,0.6666666666666666,0.6666666666666666,0.0,0.6666666666666666,0.6666666666666666
+train/videos_annotated/3002334.mp4,"a toy yellow kettle on the small pink table, steam is coming from the kettle, small tiny cups around it  ",annotated,0.3333333333333333,0.6666666666666666,0.0,0.6666666666666666,0.6666666666666666
+train/videos_annotated/1000401.mp4,create a money jump in the pool party  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.0,0.0
+train/videos_annotated/1005978.mp4,,annotated,0.3333333333333333,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/6000883.mp4,a dog and a cat running in looney toons style  ,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0
+train/videos_real/p006967.mp4,camera pans right from robot dog to real dog,real,1.0,1.0,1.0,1.0,1.0
+train/videos_real/p105242.mp4,"A young man is riding his bicycle in a skate park, performing various tricks and stunts.",real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/3000120.mp4,in an aquarium an ipod is floating down with bubbles in it  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/6003909.mp4,the sky flowers mushrooms point grass  ,annotated,0.0,0.0,0.6666666666666666,0.0,0.3333333333333333
+train/videos_annotated/1005571.mp4,summer is hot everyone wants to swimming dip water pool cartoon view  ,annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/4003510.mp4,a realistic technologic masked guy with a hoodie is dancing on techno music in the jungle from a high point of view  ,annotated,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.0
+train/videos_annotated/3004118.mp4,The pipkin is empty and filled up with ponds water and some bubbles are coming out.  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/1000361.mp4,"An Angel as big as the sky, with half the body of a horse,like Sagittarius, bearded, in the sky, mega size, filling both  horizons with his green wings,  rubies and diamonds falling from his wings, from ground to sky panning camera, realistic, 8K, Dramatic lighting, god rays, cinematic grand view  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_real/p111400.mp4,A person holding a spider-man comic book.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/3005443.mp4,Barcelona SC lifting the Libertadores Cup  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/0001064.mp4,aerial  view of an active volcano  ,annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666
+train/videos_annotated/1000247.mp4,New Yourk Timesquare advertising  Message: RICHART (Font: MODERN)  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/3001150.mp4,"back scene, a old man, far away in a deep dark forest at night, walk confused  ",annotated,0.3333333333333333,0.0,0.6666666666666666,0.0,0.0
+train/videos_annotated/2000293.mp4,"riders wore armor that was fiery red and dark blue and yellow . cinematic,ar 16:9  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/6002275.mp4,the man on this picture fighting with Superman 1 minute video  ,annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/4001778.mp4,"In space, a massive alien spaceship approaches Earth  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/5000650.mp4,1950’s super 8 footage of creature split in two  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0,0.0
+train/videos_annotated/1001945.mp4,fresh fruit and vegetables with a splash  Message: Nutri Beau (Font: MODERN)  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/4003903.mp4,"Clouds, zooming in on the mountains. Clouds moving. A breathtaking view of the untouched Sepik River and the surrounding dense green forests in the style of Studio Ghibli Miyazaki Hayao  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/2001818.mp4,"ghost on road scary eyes,hand movie slowly at midnight seen scary  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/0003278.mp4,a huge plain field with flowers and trees moving by winds  ,annotated,0.6666666666666666,0.6666666666666666,0.0,0.3333333333333333,0.6666666666666666
+train/videos_annotated/6001523.mp4,rainy sky over a cemetery 16:9  ,annotated,0.6666666666666666,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.3333333333333333
+train/videos_annotated/1000108.mp4,"Africa safari background, with some African trees and animals like zebra, elephant, lion, hippopotamus  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/7000787.mp4,"a boy doing a class test, pixar style fps 24, no blur no distortion  ",annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/7004483.mp4,Dreadnoughts attacking each other at the Battle of Jutland  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/1000191.mp4,"a soccer game being played between two kind of animals, a team of lions against a team of tigers  ",annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/3002828.mp4,at a city Zoomed image of women talking  ,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/3001170.mp4,European and American men are walking down the street in black suits.  ,annotated,0.3333333333333333,0.0,0.6666666666666666,0.0,0.0
+train/videos_annotated/8000504.mp4,a medieval large underground room with vaulted ceiling and support columns going down the center and granite walls and wooden bunkbeds  ,annotated,0.0,0.6666666666666666,0.6666666666666666,0.0,0.0
+train/videos_annotated/3000389.mp4,"two silhouette of man, fighting each other, bare hand, martial arts, purple otherworldly aura emanating from body  ",annotated,0.3333333333333333,0.0,0.6666666666666666,0.0,0.0
+train/videos_annotated/1000758.mp4,a boy is sitting on the bench  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/3003781.mp4,Ensure the music enhances the emotional impact of the story.  ,annotated,0.0,0.0,0.0,0.0,0.0
+train/videos_annotated/2002137.mp4,make a propose day images with one boy with a rose to propose a girl  ,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/0002594.mp4,"psychedelic color blur, morphing shapes, sine waves  ",annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.3333333333333333,0.6666666666666666
+train/videos_annotated/3002389.mp4,medical staff testing plants in lab  ,annotated,0.3333333333333333,0.0,0.6666666666666666,0.0,0.0
+train/videos_annotated/6002166.mp4,king cobra running through heavy water  ,annotated,0.0,0.0,0.6666666666666666,0.0,0.0
+train/videos_annotated/6002858.mp4,"Looking out on no mans land at night through a broken window, night, haunted village, Ukraine, Bakhmut, Krematorsk  ",annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/2001271.mp4,imagining a giant cat wandering in the street  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/3002710.mp4,a client undergoing an eeg measurement in a clinic  ,annotated,0.0,0.3333333333333333,0.0,0.0,0.0
+train/videos_annotated/6003927.mp4,a huge stage with red curtains and long stairs with alot of blinking golden lights with audience sitting in a rows  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/1000388.mp4,a 13 years old child in a magic forest  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_real/p105327.mp4,A man standing in front of a treadmill with a picture of him on it.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/1000343.mp4,cartoon racoon walking in the forest ar 16:9  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/3006948.mp4,"Japanese high school girls running happily in a field,8k,realistic,best quarity  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/2000893.mp4,ლ(ಠ益ಠ)ლ the hell does this take so long?  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.0,0.6666666666666666
+train/videos_annotated/0000269.mp4,"Background music: Light and inspiring melody. A wide panoramic view of a large, bright, and impressive library appears on the screen. Business people of different ages and nationalities are seen interacting with enthusiasm, laughter, and discussing books. The camera pans gently through the library, highlighting its scale and diversity. Characters pick up books and look at them with curiosity.  ",annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.0,0.6666666666666666
+train/videos_annotated/0004112.mp4,Veridium City began to heal from the scars of corruption and crime.  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.0,0.3333333333333333
+train/videos_real/p004516.mp4,the toddler in pink looks at something interesting before nodding.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/9000046.mp4,a car turning a corner,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/3002353.mp4,"The parents have encouraging smiles, and the kids look excited. 4k resolution, for kids, 3d animated, 4K  ",annotated,0.3333333333333333,0.0,0.6666666666666666,0.0,0.0
+train/videos_annotated/3002028.mp4,30 seconds video of a wolf looking at the moon  ,annotated,0.3333333333333333,0.0,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/2001661.mp4,towering at a staggering 60 meters  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/0001742.mp4,"In a lush jungle setting, a large and content cow is peacefully grazing on a variety of plants. A small, vibrant bird sits perched on a nearby branch, looking joyful.  ",annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.3333333333333333,0.6666666666666666
+train/videos_annotated/9000274.mp4,a vase and scissors,annotated,0.3333333333333333,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/0001683.mp4,a red dragons eye  glistens with sunlight shining off of it  ,annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.3333333333333333,0.6666666666666666
+train/videos_annotated/1003185.mp4,A teddy bear in a suit singing Christmas carols  ,annotated,0.6666666666666666,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/8001860.mp4,a border collie running towards a robot sheep  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.0,0.0
+train/videos_annotated/2005028.mp4,"black earth rotating that can be seen from the moon, dark horror mysterious style hopeless  ",annotated,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.0,0.6666666666666666
+train/videos_annotated/1000352.mp4,"a cowboy , with a violonist very happy, 5 finger  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/8000434.mp4,video of Sugar Maple (Acer saccharum) growing  ,annotated,0.3333333333333333,0.0,0.6666666666666666,0.0,0.3333333333333333
+train/videos_real/p105298.mp4,"A group of people, including a man, a woman, and two children, are standing in front of a painting in a museum.",real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/2006000.mp4,"partying dancing talking crowd bar evening, uhd, cinematic motion, realistic  ",annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_real/p001988.mp4,a toy plane flies by the camera.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/2005611.mp4,Zoom in on an exterior window in the wall of a 1932 apartment building  ,annotated,0.6666666666666666,0.6666666666666666,0.0,0.3333333333333333,0.6666666666666666
+train/videos_annotated/4000369.mp4,"painting depicting the following ideas: Just when you least expect it, you encounter a roaring river you need to cross,  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/0006578.mp4,Powerful car engine and car engine oil  ,annotated,0.6666666666666666,0.3333333333333333,0.3333333333333333,0.0,0.0
+train/videos_annotated/4001104.mp4,"a Crowd of people dancing at music festival, colorful flashing lights  ",annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/3002997.mp4,A silhouette of a scientist in a dimly lit laboratory. In anime style  ,annotated,0.3333333333333333,0.6666666666666666,0.0,0.6666666666666666,0.3333333333333333
+train/videos_annotated/3001550.mp4,continous research of life forms by the scientist  ,annotated,0.3333333333333333,0.0,0.6666666666666666,0.0,0.0
+train/videos_annotated/0006675.mp4,liminal space horror with elf screaming  ,annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.3333333333333333,0.0
+train/videos_annotated/1002788.mp4,Napoleon with his army in a dark and sinister place  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/1003411.mp4,"Pixie Puddle and Color Creatures celebrating amid a magical explosion of colors, with one color missing.  ",annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/3001021.mp4,photo of the sky at the moment of birth  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/1000235.mp4,LV spring summer 2025 fashion show  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/1001574.mp4,Visualize the understanding that both prayer and fasting are expected Christian duties.  ,annotated,0.0,0.0,0.6666666666666666,0.0,0.0
+train/videos_annotated/2002174.mp4,"In the yard there are 2 cats, 1 yellow, 1 white, playing with each other  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/2001246.mp4,woman on the floor of a city apartment weepin city in the background  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/3002347.mp4,eyenstein and tesla doing science battle  ,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_real/p101569.mp4,There is a tunnel in the side of a body of water.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/6004282.mp4,"a lady standing with clouds moving fast above her, direction up. Hd  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.0,0.0
+train/videos_annotated/3005762.mp4,"Chinese panda on a rocket to the planet, 3d animation  ",annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/7000460.mp4,"Close up photo of a neon green flower with a bee covered in pollen in the flower and a mushroom house in the background, 8k, highly detailed, digital painting, sharp focus, concept art, matte, bright colors, masterpiece, establishing shot  ",annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/2002990.mp4,the ancient building that serves as a center of learning and a bridge between worlds.  ,annotated,0.6666666666666666,0.6666666666666666,0.0,0.3333333333333333,0.6666666666666666
+train/videos_annotated/3006929.mp4,A Spanish palace with illuminated glass windows  ,annotated,0.0,0.6666666666666666,0.6666666666666666,0.0,0.0
+train/videos_annotated/3001290.mp4,two friends drinking a beer in a bar one at the phone recibe a text  ,annotated,0.3333333333333333,0.0,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/1002687.mp4,"interiors on a futuristic aircraft carrier, blade runner and alien movie aesthetics, science fiction, 1975 design style  ",annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/s000627.mp4,Historical footage of California during the gold rush.,annotated,1.0,1.0,1.0,1.0,1.0
+train/videos_real/p002219.mp4,a man in red walks into the frame on the right.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/3001392.mp4,"In the rain at night a boy with his soccer ball is looking towards the goal, 4k  ",annotated,0.3333333333333333,0.6666666666666666,0.0,0.6666666666666666,0.3333333333333333
+train/videos_annotated/0002415.mp4,"dizzy video of just a video that mixed every color as a color of rainbow, colorful  ",annotated,0.6666666666666666,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666
+train/videos_annotated/3000559.mp4,"young boy playing football in ground field in village at afternoon, style: Realistic, camera: pan left  ",annotated,0.3333333333333333,0.0,0.6666666666666666,0.0,0.0
+train/videos_annotated/3005617.mp4,3d animation rendering badass cool ninja jumping on buildings 4k detailed Cinematic 60 fps  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.0,0.3333333333333333
+train/videos_annotated/4000898.mp4,speedy gonzales runs out of the office  ,annotated,0.6666666666666666,0.0,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/0002264.mp4,A pink sugar queen flying into the sky  ,annotated,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666
+train/videos_annotated/1000366.mp4,A video of a mob of people in front of a burning vehicle at a riot  Message: DIER DEOL (Font: MODERN)  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/7001608.mp4,Universe entery into the brain of beautiful woman .  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/2006139.mp4,surreal pendulum man stares at evil clock. bright colors. evil vibes.  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_real/p105621.mp4,A man with a disability is being awarded a medal at an event.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/8001609.mp4,"burn effect silent film person with octopuspot struggles,high resolution,noise basquit color palette  ",annotated,0.0,0.0,0.6666666666666666,0.0,0.3333333333333333
+train/videos_annotated/7000023.mp4,"Gandalf wearing sunglasses, holding a potato, dancing with Micky Flanagan  ",annotated,0.3333333333333333,0.0,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/9000285.mp4,a person and a toothbrush,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/2001068.mp4,"illustrate an open bible while a light wind blows the pages of the bible.  realism, ultra realistic, 8k  ",annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.0
+train/videos_annotated/s000419.mp4,A Samoyed and a Golden Retriever dog are playfully romping through a futuristic neon city at night. The neon lights emitted from the nearby buildings glistens off of their fur.,annotated,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/3005089.mp4,a funny logo to a youtube chanel  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/3001562.mp4,cartoon. drone shot from above. sand dunes. one human walking to go to work.  ,annotated,0.3333333333333333,0.0,0.6666666666666666,0.0,0.0
+train/videos_annotated/7003184.mp4,exploration of level 0 in the backrooms  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/3000418.mp4,do you understand now in a crash zoom  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/2005044.mp4,"gym motivation video that show a boy working out hard, pushing limits, intense training  ",annotated,0.6666666666666666,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/6003034.mp4,"Purple flowers in a mysterious forest, the wind moving flowers  ",annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/6002821.mp4,ghost nurse in a empty road in the nigth  ,annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/2002569.mp4,a girl run on the mood  ,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/1006514.mp4,the last bedroom light switches off leaving us in total darkness. Cinematic  ,annotated,0.3333333333333333,0.0,0.6666666666666666,0.0,0.0
+train/videos_annotated/0001404.mp4,“The mother and son are playing Plants vs. Zombies game.”  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/3000663.mp4,"Picture with red background and a gold boat. The boat is a traditional wooden rowboat with a curved bow and stern. Inside the boat, two muscular human arms are armwrestling.  ",annotated,0.3333333333333333,0.0,0.6666666666666666,0.0,0.0
+train/videos_annotated/4001340.mp4,Change the background into a beautiful meeting room of a modern office. The standing person is the boss of the company. Make the standing person video giving a motivational speech impressive to listeners.  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/5000601.mp4,Freddy from five nights at Freddy’s looking at the camera with human eyes twitching  ,annotated,0.6666666666666666,0.6666666666666666,0.0,0.3333333333333333,0.6666666666666666
+train/videos_annotated/0001696.mp4,"A playful comparison between DreamFusion and everyday objects, like using it to summon a cup of coffee instead of making it.  ",annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/3002498.mp4,mars dota 2 with its large army  ,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/7000808.mp4,guitarist playing on the edge of a cliff  ,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_real/p001698.mp4,the man lands onto the ground.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/3005564.mp4,"A reunion hug filled with mixed emotions,cinematic shot, 4k,  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/3005596.mp4,paint a picture with a brush  ,annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/3005520.mp4,"Superman shows the contents of his empty wallet, there is no money  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/6000786.mp4,young woman checking her body in the mirror. looks sad and dissatisfied  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_real/p008314.mp4,first trapeze artist goes down,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/3000026.mp4,messi scoring a goal for barcelo FC against Real Madrid FC  ,annotated,0.3333333333333333,0.0,0.6666666666666666,0.0,0.0
+train/videos_annotated/4000283.mp4,"Stingray and starfish Illustrate their journey through colorful coral reefs, racing against speedy clownfish.  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/1003098.mp4,"a party of animals and frogs dancing with pastel colors aesthetics comics with pastel colors full hd defined style illustration full hd extta details, well defined lights and contrasts  ",annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/1005329.mp4,"Darkness, dark castle on the eadge of the world  ",annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/1002456.mp4,walking blue huge leopard in the forest  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/7004257.mp4,high level operation concept of a military command post  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/1000688.mp4,The camera is shooting from above. Alice fell from above to the ground.a lot of colorful mushroom  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/7001936.mp4,"Lana Del Rey holding a balloon in the shape of the letter k, hyper realistic, in the style of super 8  ",annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.3333333333333333,0.6666666666666666
+train/videos_annotated/6003209.mp4,pixel art dark blue cat walking through deep forest  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/1004076.mp4,"RAVE IN THE FOREST, SURROUNDED BY ALIENS AND SAMURAIS, MAD MAX STYLE  ",annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/2000200.mp4,"following zebra in the savannah, zoom in, hd, 4k  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/6003332.mp4,"Side on view, Super Mario stands facing Sonic The Hedgehog, Super Mario is holding a large hammer behind his back, green ground, blue sky background, fluffy clouds with smiling faces  ",annotated,0.0,0.6666666666666666,0.3333333333333333,0.0,0.3333333333333333
+train/videos_annotated/3005094.mp4,Gigi Becali playing football for Steaua Bucharest running with soccer ball  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_real/p111703.mp4,The tractor is plowing a field with a furrow press.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/4000479.mp4,Create a bug turtle that is a funny meme  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/4001442.mp4,"an animation of a shivling discovered under a tree, set against a mountainous backdrop  ",annotated,0.3333333333333333,0.6666666666666666,0.0,0.6666666666666666,0.6666666666666666
+train/videos_annotated/2005992.mp4,"keyboard, sky, newspaper, the stars art group, caras ionut  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_real/p108357.mp4,A man is screaming at another man.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/9000256.mp4,a potted plant and a tv,annotated,0.0,0.0,0.3333333333333333,0.6666666666666666,0.0
+train/videos_annotated/4000099.mp4,"zoom in Whales swimmimg in dark sky with auras borials from norwey , HDR  ",annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.0,0.6666666666666666
+train/videos_annotated/7003892.mp4,a man shouting anime style close up short 8k hd  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0
+train/videos_real/p106007.mp4,There is a bottle of apple cider vinegar sitting on a wooden surface.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/2000443.mp4,Santa smashing an elf with a hammer in 1960s Rudolph the Red Nosed Reindeer claymation style.  ,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/3000924.mp4,"Wild animals in the jungle, covered with trees  Message: Zoo (Font: MODERN)  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/3002093.mp4,cars competing in the baja 1000 on deserted roads with vegetation  ,annotated,0.3333333333333333,0.0,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/4000777.mp4,connected head in flashes of light slow motion  ,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/5001468.mp4,A cheetah quickly runs past the camera in the jungle  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/2000571.mp4,"a 3 minute detailed video Beethoven with three eyes and a thick beard who plays the piano , draws pictures and sits on a dog. It all takes place in the Forest, next to Hitler.  ",annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666
+train/videos_annotated/4003486.mp4,"cloudy forecast, tornado in the background  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/0005965.mp4,desert places with lots of animals  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/9000417.mp4,a dog playing in park,annotated,0.3333333333333333,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_real/p001571.mp4,a person scrapes the food into a bowl.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/1001609.mp4,"girl meditation under the moon that shines bright, night style  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/0001713.mp4,create small video about the value of crypto  ,annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.3333333333333333,0.6666666666666666
+train/videos_real/p111897.mp4,A close up of a shirt with a tag on it.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/4004458.mp4,"a cute black cat runs on the moon, cinematic  ",annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_real/p110726.mp4,A person cooking on a camp stove near a lake.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/7002356.mp4,person surfing on the beach resolution 1080x720  ,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/2001901.mp4,Man move around dancing with a woman; cinematic hd  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/5001380.mp4,"create a helicopter flying over a mountain of ice, with a train on the tracks entering a tunnel  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/7000743.mp4,Create me a 4k video with red flowers sunset and butterflies in nature  Message: sas (Font: MODERN)  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_real/p004338.mp4,the bird flies off the branch,real,1.0,1.0,1.0,1.0,1.0
+train/videos_real/p009501.mp4,animal falls into the water.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/3003517.mp4,a man is paying money to his laptop 4k  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/7004414.mp4,"Boy with the head of a jaguar, dancing down the school hallway  ",annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/0003410.mp4,happy yellow budgie dancing with blue russian cat listening to the rock music  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/1000713.mp4,sky full of star which are twinkling  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/4001979.mp4,A lone viking rows a huge viking boat from above in a storm. It goes in a circle.  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/5000953.mp4,a boy wearing crown from king  ,annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666
+train/videos_annotated/3003810.mp4,a little girl in a pink dress plucking red roses from her garden  ,annotated,0.6666666666666666,0.3333333333333333,0.0,0.3333333333333333,0.0
+train/videos_annotated/6001120.mp4,"starship warping into hyperspace, passing many planets and moons on its way  ",annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/6004270.mp4,A spaceship takes off from a giant mushroom planet inhabited by humans. A dazzling daytime sky. Photorealistic.  ,annotated,0.0,0.0,0.6666666666666666,0.0,0.0
+train/videos_annotated/7004334.mp4,the connection between me and beijing  ,annotated,0.0,0.6666666666666666,0.3333333333333333,0.0,0.0
+train/videos_annotated/0000656.mp4,Earth rotation and all around the World 4k aspect ratio 16:9  ,annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666
+train/videos_annotated/2001615.mp4,"Have you ever ordered a pizza at home? Create an illustration that captures the joy of receiving a freshly delivered pizza., Provide a detailed explanation of a cozy living room with a family or friends eagerly awaiting the pizza., Include a detailed description that conveys the excitement and anticipation in the atmosphere., Style: Illustration, Implement: Digital illustration with a focus on warm colors and expressive characters  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/9000192.mp4,"a donut on the top of broccoli, front view",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/3004714.mp4,teddy bear Adventure in the Land of Colors  ,annotated,0.3333333333333333,0.6666666666666666,0.0,0.3333333333333333,0.6666666666666666
+train/videos_annotated/0002512.mp4,close up of boys eyes opening in b ed at night  ,annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666
+train/videos_annotated/7004439.mp4,"ultra hd 8k video, 80’s dark fantasy theme, extremely detailed, ultra realistic, 4k, 8k, no motion blur, wizard coming out of an illuminating hole in the ground next to an ominous gloomy castle, light mist, musky atmosphere, dungeon in the distance, evil creatures near by, HD, 80’s dark fantasy theme  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/2000552.mp4,"Goku, Blazing Fire, Hair Flowing, Glowing eyes  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/2001128.mp4,2 men fighting with lightning on a high mountain pixel art style  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/4004729.mp4,A human hand inserts a small chip into the slot of a control panel  ,annotated,0.6666666666666666,0.3333333333333333,0.3333333333333333,0.0,0.3333333333333333
+train/videos_annotated/5000584.mp4,a magical  orbet made in gold and silver rotating  Message: Argentina (Font: MODERN)  ,annotated,0.6666666666666666,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_real/p111960.mp4,An aerial video shows a village in a mountainous area.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/5000033.mp4,couple holding butterfly in hand at the beach  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/5000613.mp4,"Picture Bob in his bakery, trying to carry a tray full of pastries but tripping over his own feet, with pastries comically flying in all directions.disney  ",annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/0004594.mp4,"figure walking, sinster, motion, cineamtic, movement, Zoom Shot, Eye Level Shot  ",annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_real/p009204.mp4,child picks up purple object,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/s000664.mp4,"A stylish woman walks down a Tokyo street filled with warm glowing neon and animated city signage. she wears a black leather jacket, a long red dress, and black boots, and carries a black purse. she wears sunglasses and red lipstick. she walks confidently and casually. the street is damp and reflective, creating a mirror effect of the colorful lights. many pedestrians walk about.",annotated,1.0,1.0,1.0,1.0,1.0
+train/videos_real/p003199.mp4,the swan on the right spins around.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/2004376.mp4,"man and woman, two lovers walking in the park, stars, night, neon  ",annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666
+train/videos_annotated/4001805.mp4,make a starburst and make the girl move.  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.0,0.6666666666666666
+train/videos_annotated/0004286.mp4,man sitting at desk with a headset that is answering the phone  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/3003254.mp4,"Computer circuits reaching down like fingers from the sky, roots that are growing upward, cybernetic, futuristic, organic, forest floor  ",annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/4000601.mp4,"beautiful women dancing in a future scenary; camera effect: zoom in and out, quality: 4K  ",annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/6000718.mp4,"Grimli, now clad in armor, stands atop a mountaintop, overlooking a vast kingdom. 10 seconds long, black and white screen  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.0,0.3333333333333333
+train/videos_annotated/3004436.mp4,"In the city, there are rigid and stiff buildings lining the streets, with several cars moving along the roads and running busy people, all in black and white.  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/0005146.mp4,A Chinese man working on his iPhone in a big street  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0,0.0
+train/videos_annotated/0003589.mp4,"Your true potential, a gem yet uncovered, it rests beyond the boundaries of your comfort zone, waiting, yearning to shine.  ",annotated,0.3333333333333333,0.3333333333333333,0.0,0.0,0.0
+train/videos_annotated/0000924.mp4,Michael Jordan and Messi playing table tennis in one scene.  ,annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.3333333333333333,0.0
+train/videos_annotated/3005771.mp4,first computer in the world and year  ,annotated,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.0
+train/videos_annotated/0002353.mp4,"a hand is coming out of an old notebook, grabbing a colorful globe in a fantasy world  ",annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0,0.6666666666666666
+train/videos_annotated/3006523.mp4,poodle doing a backflip on the beach  ,annotated,0.0,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/2004778.mp4,"Transition to the trio entering the mystical Whispering Woods, with animated elements showcasing talking trees and glowing mushrooms. Use vibrant colors and magical effects to convey the journey through the enchanted forest.  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/4001709.mp4,"amazing garden in the sunlight, detailed  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/3000849.mp4,"portrait of hellraiser cenobite in the style of wayne barlowe, gustav moreau, peter mohrbacher, bussiere, roberto ferri, santiago caruso, luis ricardo falero, austin osman spare  ",annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.0,0.0
+train/videos_annotated/3003085.mp4,"a women is talking to a boy and the boy is ignoring her, busy over phone. Make it 15 seconds longer. 2d video, cartoon style, high quality  ",annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_real/p005769.mp4,the girl touches her hair.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/0002446.mp4,anime character using phone with anime mobile app  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/6000157.mp4,a video of a bright blue river flowing tropical  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/4000523.mp4,Empower Women to Find Their Path to Success  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/9000282.mp4,a potted plant and a tv,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/6002406.mp4,a young woman walking through rows of extremely tall and large flowers  ,annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/3001858.mp4,Wander the rugged mountain roads of Hanfeng Peak and stroll under the ancient fairy trees  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/2002702.mp4,"She still had many adventures in her imagination, 3d cartoon.  ",annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0,0.6666666666666666
+train/videos_annotated/2000797.mp4,a Scene where the two anime characters Sun Goku from dragon ball Z super sayain 2  is standing face to face with the sorcerer Gojo  Satorou from jujutsu Kaisen  they should be staring at one another with angry like they are about o attack one another the location is the destroyed city in shibuya japan  ,annotated,0.3333333333333333,0.6666666666666666,0.0,0.0,0.6666666666666666
+train/videos_annotated/3000878.mp4,a man in superhero suit. Full suit in gold. Background skyscrapers  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/3003853.mp4,a scene of a man surrounded by flames fighting a rock monster  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/7002869.mp4,"A group of men in military uniforms sitting around a table, playing a game with ice cream balls and snowballs. Napoleon era  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/0002567.mp4,"man taking products out of a shelf in the supermarket. Advertisement, cinematic quality  ",annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/1000075.mp4,"a mcrib sandwich taking over the world, realistic  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.0,0.0
+train/videos_annotated/3001220.mp4,generate image of cartoon rocket going to space  ,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/s000861.mp4,No prompt,annotated,1.0,1.0,1.0,0.0,1.0
+train/videos_annotated/2000825.mp4,"The lone survivor, Sara, stands before the mirror  ",annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/7001470.mp4,Little Red Riding Hood sits down next to her grandmother and starts talking to her.  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_real/p106189.mp4,A black and white photo of a man holding a telescope.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/7001037.mp4,monster tackling a 1970s game show contestant in a studio obstacle course  ,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/1003599.mp4,three astronauts walking into he surface of mars during sunset  ,annotated,0.3333333333333333,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_real/p103589.mp4,"A football game is being played on the field, with players running and catching the ball.",real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/2002913.mp4,A hobbit wearing a batman costume  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/1004012.mp4,老鹰在大海上飞翔 Eagles fly over the sea  ,annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/6000990.mp4,"portrait of a cat, zooming out  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/4000866.mp4,4 indian kings talking to each other in palace  ,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/0002504.mp4,a mom reciting a holy quran infront of her daughter  ,annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.3333333333333333,0.6666666666666666
+train/videos_annotated/1004618.mp4,"a book with blue covers opening its pages, on the grass, meadow with totally red flowers  ",annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/1006963.mp4,"king Shango orisha handsome Man, Very muscle showing  ",annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/4002361.mp4,"two robot gold godzilla with tree head , arms and hands  ",annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/6002628.mp4,"sunrise suddenly wind blows across field of rose of sharon, 4k, ultra define, cinematic  ",annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/8001293.mp4,"A serene night sky illuminated by the gentle glow of the Moon, casting silvery reflections on calm waters: move image as live.  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0,0.3333333333333333
+train/videos_annotated/4002306.mp4,a train that has a dense forest on its right side and a small clearing with a sturgeon on the left side and a night with stars in the sky above it  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0,0.3333333333333333
+train/videos_annotated/0006133.mp4,"a realistic lowrider wire wheel rotating on a continuous loop, 8K, unreal engine, highly realistic, ultra realistic, highly detailed, ultra detailed  ",annotated,0.3333333333333333,0.6666666666666666,0.0,0.0,0.3333333333333333
+train/videos_real/p108555.mp4,A stage with a screen that says smart pedal function.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/8002614.mp4,a man and a wo man hit in the park  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/1002723.mp4,"closeup shot rotating around a sunny surreal landscape of mirrored jewels reflecting each other infinitely. In the center of the scene is Taylor swift dressed in a couture expensive furs. She is standing on a platform made of a patchwork of different textures, including neon and glittery shimmering jewels, whimsical feel, The lighting is a mix of strobe lights, neon and colored gels creating a dreamlike atmosphere  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/3000901.mp4,charlize theron walking with bikini in sidewalk epcot center  ,annotated,0.0,0.3333333333333333,0.0,0.6666666666666666,0.3333333333333333
+train/videos_annotated/1003488.mp4,3d dolphin in ocean with moving  ,annotated,0.3333333333333333,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/4002404.mp4,girl hanging out with chicken in a garden. ghibli studio  ,annotated,0.0,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.0
+train/videos_annotated/0006012.mp4,mexican dance in street in cyborg vintage  ,annotated,0.0,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/2003964.mp4,"ornate green and gold casino chip, embossed with clover design  ",annotated,0.6666666666666666,0.3333333333333333,0.0,0.6666666666666666,0.6666666666666666
+train/videos_annotated/4001638.mp4,an advanced race of highly intelligent octopus people  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/1002074.mp4,"The riverside scene on the Qingming Festival is animated, depicting the prosperous street scene. The night scene is beautiful, and the movements and gestures of the characters are realistic.  ",annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/1001229.mp4,A pair of crows lived in their nest on that tree.  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/4002742.mp4,,annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.3333333333333333,0.3333333333333333
+train/videos_annotated/7000635.mp4,"Ferrari 812 Fast and Benz G Wagon running towards the camera, close shot  ",annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/0001782.mp4,Show the mirage on the horizon turning into a tangible oasis. Convey the sense of achievement and fulfillment as they approach their final destination  ,annotated,0.3333333333333333,0.6666666666666666,0.0,0.0,0.6666666666666666
+train/videos_annotated/0000679.mp4,"rabbit eating carrots, claymation, Wallace and gromit style  ",annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/0003844.mp4,scary face of Ronald McDonald talking front view  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/6002082.mp4,Describe a challenge or obstacle that Anitha and Vikram face during their journey to find the singing bird. How do they overcome it?  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.0,0.0
+train/videos_annotated/4002983.mp4,sexy blonde woman wearing crop top  ,annotated,0.0,0.0,0.6666666666666666,0.0,0.0
+train/videos_annotated/2000301.mp4,image of futuristic earbuds with screen  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_real/p106438.mp4,A football player in a maroon uniform running with the ball.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/2001727.mp4,a mouse horseman rides through a fairy forest  ,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/3004693.mp4,"mystical lion, like a phoenix, red and black  ",annotated,0.0,0.6666666666666666,0.0,0.3333333333333333,0.6666666666666666
+train/videos_annotated/2002617.mp4,moove camera in room space Galaxy style 3d  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/0002611.mp4,The structure has changed and has been deformed.image:mmexport1700187501277.jpg  ,annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.3333333333333333,0.6666666666666666
+train/videos_annotated/5000647.mp4,an 2d flat ilustrated colourful 90s indian road traffic jam  ,annotated,0.6666666666666666,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/0006686.mp4,a 1950’s husband standing in a window looking outside with a cup of coffee in his hand. He has glasses and a button up shirt. There is 1950’s cars on the street. Colouring is cyan and pink  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/1003418.mp4,a baby girl with her grandfather and grandmother  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/0002413.mp4,the sun opens a door by eating a sausage  ,annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.0,0.6666666666666666
+train/videos_annotated/6000985.mp4,a grey alien interviewed by cia agents in a secret room  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/0002804.mp4,visualization of a lexus car in the form of a human body  ,annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.0,0.6666666666666666
+train/videos_annotated/4001034.mp4,"two women standing close together leaning in to each other, Hyper realistic, 8K, Unreal Engine, Movie sequence  ",annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/2002923.mp4,a cute girl in white top and skirt  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/2001920.mp4,some happy children in the class they are jumping around and playing  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/3001874.mp4,The fox immediately started running away. The hunting dogs are in hot pursuit  ,annotated,0.3333333333333333,0.0,0.6666666666666666,0.0,0.0
+train/videos_annotated/0000706.mp4,trailor of a badminton superstart which show some glimpse of his struggle  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/6000339.mp4,"a red crab eating , fish ball lens  ",annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/5000643.mp4,"a young boy with yellow scale near his yellow eyes and gold long hair and pointed ears holding up a gold bow and shoot flamy arrow through the night sky, realistic  ",annotated,0.6666666666666666,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/8003755.mp4,The puppy runs towards the boy  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/4003154.mp4,A fuchsia rose with diamond petals laid in water against a glittering background of stars falling from the sky and illuminated by divine light.  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/6003227.mp4,cat listening to ipod with ipod headphone cable bouncing  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/4004118.mp4,generate a beach view with background mountain  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/2006871.mp4,"three adventurers in pirate garb, a Father and his 2 daughters running away  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0,0.3333333333333333
+train/videos_annotated/0005935.mp4,elephent giving water bottle to human  ,annotated,0.6666666666666666,0.6666666666666666,0.0,0.3333333333333333,0.6666666666666666
+train/videos_real/p105057.mp4,It is a dark background with colorful lines that resemble sound waves.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/s000357.mp4,a giant cathedral is completely filled with cats. there are cats everywhere you look. a man enters the cathedral and bows before the giant cat king sitting on a throne.,annotated,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/4000164.mp4,"The wind gently blows, and her hair moves. Nothing else moves.  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/4003226.mp4,Warcraft Lich King going under the fonk  ,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/2000152.mp4,"The sun exploding, thus creating the earth  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/0001347.mp4,ruined middle eastern city in fog  ,annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666
+train/videos_annotated/0004157.mp4,"at a rave party, Jesus punches Santa Claus. Around them people dance and lights beam.  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0,0.3333333333333333
+train/videos_annotated/5001755.mp4,a short river in which a leaf float on water and a glowing stone has on leaf  ,annotated,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.3333333333333333,0.0
+train/videos_real/p100799.mp4,A man and a woman are on a radio show.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/7002680.mp4,"sowrdsmen standing still in a battlefield, camera closes in, cinematic shot  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/7002370.mp4,:man in space suite floating in space  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0,0.6666666666666666
+train/videos_annotated/1006990.mp4,girl riding a motorcycle on a fall road  ,annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/1000044.mp4,cake that says jesse on top  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/2006492.mp4,people wearing beach clothes during winter as they have had tabasco  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/5000450.mp4,chicken transformers movie trailer where chickens transform into cars  ,annotated,0.6666666666666666,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/8000401.mp4,Petals scatter in the wind. image. fast.  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_real/p104268.mp4,The royal wedding of prince charles and princess charlotte of wales.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/1005291.mp4,"a small dog running in the garden, realistic, 4K, sunshine  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/6001702.mp4,A ghost ship emerges from the ocean  ,annotated,0.0,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/s000172.mp4,fly through tour of a museum with many paintings and sculptures and beautiful works of art in all styles,annotated,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/1002141.mp4,"man laughing hysterically in blue shirt, 24mm  ",annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/s000539.mp4,Tour of an art gallery with many beautiful works of art in different styles.,annotated,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/4001814.mp4,a man hiding burnt cigarettes inside of mashed potatoes  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/0003992.mp4,Scientists are hopeful that further studies of extremely ancient human DNA will help clarify these mysteries.  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/0005349.mp4,create an image of wildlife in the savanna  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_real/p105037.mp4,Person is installing a standing support for a hobie outback kayak using an h-bar.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/1003505.mp4,A forest with fairies flying and fairies jumping through the trees  ,annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/6000919.mp4,a stunning sunset in metropolitan city  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/6002426.mp4,golf ball rolling across freshly cut green  ,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/2001970.mp4,Howard Hughes seen in the cockpit of the Hercules plane 1930s  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/4000192.mp4,screen full of light pink cotton clouds，movement  ,annotated,0.6666666666666666,0.3333333333333333,0.0,0.0,0.6666666666666666
+train/videos_annotated/0000359.mp4,man sitting at desk with a headset that is answering the phone  ,annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666
+train/videos_annotated/2001927.mp4,"Intense volcanic eruption, smoke billowing and rising in turbulent waves.  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/8001861.mp4,A man was driving a jeep through the desert with fighter jets chasing him.  ,annotated,0.3333333333333333,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_real/p103186.mp4,A person is riding a bicycle on a trail and the camera is mounted on the handlebars of the bike.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/3004125.mp4,A cat swiming in the pool  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/2002793.mp4,a large city melting in the heat under a big bright sun  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0,0.0
+train/videos_annotated/0001907.mp4,a basketball player slow motion walking at camera with a cool basketball jersey design. 10sec video  ,annotated,0.6666666666666666,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666
+train/videos_annotated/s000557.mp4,"A flock of paper airplanes flutters through a dense jungle, weaving around trees as if they were migrating birds.",annotated,1.0,1.0,1.0,1.0,1.0
+train/videos_real/p107710.mp4,Person women are sitting at a table with laptops in front of a purple background.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/3002434.mp4,create a photorealistic cinematic scene shot by Steven Spielberg of the inside of a cave tunnel with a 2feet deep water  ,annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666
+train/videos_annotated/1002650.mp4,video of A furry coffee cat standing and dancing  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/1003970.mp4,a sky of Nantes France in the sunrise from a plane  Message: Nantes (Font: MODERN)  ,annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/0005968.mp4,"a woman riding a bicycle as envisioned by Yves Tanguy, Ellsworth Kelly, and Nicolas Poussin  ",annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/3000967.mp4,A pale elf moonlight cleric  kneeling in front of the full moon and praying with his crescent neclace shaped relic.  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/2000462.mp4,"A golden eagle flies over ancient Greece, lightning flashes and Zeus the god of thunder and lightning stands in the sky  ",annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.3333333333333333
+train/videos_real/p105031.mp4,A close up of the side of a car with trees in the background.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/2003987.mp4,cartoon joe biden eating green ice cream in Japan  ,annotated,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.3333333333333333
+train/videos_annotated/0000645.mp4,the number 333 written all over screen in black and white  ,annotated,0.6666666666666666,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666
+train/videos_annotated/0001382.mp4,Liam was known throughout the village for his generous heart and unwavering kindness  ,annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.0,0.6666666666666666
+train/videos_annotated/2000851.mp4,"sonic running speed of light on Blue
+  in the city  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/s000055.mp4,"Based in Toronto, shy kids are a multimedia production company who utilized Sora for their short film about a balloon man. “We now have the ability to expand on stories we once thought impossible,” shares the trio made up of Walter Woodman, Sidney Leeder and Patrick Cederberg.  Walter, who directed Air Head, remarks that “as great as Sora is at generating things that appear real, what excites us is its ability to make things that are totally surreal. A new era of abstract expressionism.” Speaking to the wider industry, “people from all over the world with stories ready to burst out of their chests finally have the opportunity to show the world what’s inside.”",annotated,1.0,1.0,1.0,0.0,1.0
+train/videos_annotated/s000048.mp4,"Based in Toronto, shy kids are a multimedia production company who utilized Sora for their short film about a balloon man. “We now have the ability to expand on stories we once thought impossible,” shares the trio made up of Walter Woodman, Sidney Leeder and Patrick Cederberg.  Walter, who directed Air Head, remarks that “as great as Sora is at generating things that appear real, what excites us is its ability to make things that are totally surreal. A new era of abstract expressionism.” Speaking to the wider industry, “people from all over the world with stories ready to burst out of their chests finally have the opportunity to show the world what’s inside.”",annotated,1.0,1.0,1.0,0.0,1.0
+train/videos_annotated/3001237.mp4,"A 3D animation, Peaceful Scene of a Car Driving on a road through an empty Dessert  ",annotated,0.3333333333333333,0.0,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/3006035.mp4,"Giants Eagles fly  on the Great Sea in the down, fantasy style tolkien  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/3001782.mp4,A thousand moons rise in the night sky and birds fly  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/1001012.mp4,santa claus with candy having fun with kids  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/2002324.mp4,Shaggy giving the middle finger as same as eminem but cool and with an epic effects the middle finger of dead from shaggy  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/4001445.mp4,prompt:a talking robot tell about imporance of AI.  ,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.0,0.6666666666666666
+train/videos_annotated/0004797.mp4,generate video of 9:16 ratio in which  experts meticulously inspecting raw materials and crafting of stainless steel furniture pieces with precision in its manufacturing unit  ,annotated,0.0,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/1002457.mp4,"Student arriving home at night, anime style  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/7001733.mp4,"1 rocket launch into space, astronaut, ground crew, aerospace, spaceship, ISS  ",annotated,0.6666666666666666,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.6666666666666666
+train/videos_annotated/1000250.mp4,"In a tall building or on the top of a mountain, a young modern beauty looks into the distance, symbolizing the missing and waiting for the lover.  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/1001280.mp4,"Envision the townspeople gathered around, sharing laughs and tales of the mischievous gingerbread trio, as the trio themselves peek out from their gingerbread house, savoring the memories of their sweet adventure.  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/0006804.mp4,video of a cow eating ice cream  ,annotated,0.0,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/8001755.mp4,a creepy no leaves tree with face in the dark forest camera zoom out  ,annotated,0.0,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/7002087.mp4,Three to four cute cartoon pillows running on the bed  ,annotated,0.6666666666666666,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.3333333333333333
+train/videos_annotated/5000122.mp4,a cute little gliding green frog blinking eyes and seated on a leaf of tree  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/3005638.mp4,a high achiever and very successful man image  ,annotated,0.3333333333333333,0.3333333333333333,0.0,0.0,0.0
+train/videos_annotated/1001294.mp4,Many brilliant fireworks are blooming in the sky  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/0004277.mp4,"a warrior princess wielding a large sword, a red and gold outfit with long black hair 4k detailed backlit cinematic  ",annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.3333333333333333
+train/videos_annotated/0005368.mp4,"Many centuries ago, in the splendor of ancient Jerusalem  ",annotated,0.3333333333333333,0.6666666666666666,0.0,0.0,0.0
+train/videos_annotated/4001947.mp4,"Huawei Starflash is far ahead of Starflash technology，The Lord Andy Lau is not afraid of running out of wood! Extraordinary master, Andy Lau!  ",annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/5000557.mp4,playing with kids in Yosemite National Park  ,annotated,0.6666666666666666,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/3001398.mp4,sing the song day of our youth  ,annotated,0.6666666666666666,0.6666666666666666,0.0,0.6666666666666666,0.3333333333333333
+train/videos_real/p107632.mp4,A young man wearing a black hooded sweatshirt is standing on a snow-covered field and talking to another man.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/6000271.mp4,"kashmiri village , villager man women motion realistic dron view  ",annotated,0.0,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/2000287.mp4,In a Straight road moterbike moving very fast  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/2000644.mp4,"a little girl holding her pink teddy bear hands, walking on the hills with a mountain view, ghibli styles by miyazaki  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/2004262.mp4,"Approaching the hut, the night was starlit  ",annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/7001058.mp4,few Trees with some moss on the bark  ,annotated,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666
+train/videos_annotated/s000683.mp4,"Animated scene features a close-up of a short fluffy monster kneeling beside a melting red candle. the art style is 3d and realistic, with a focus on lighting and texture. the mood of the painting is one of wonder and curiosity, as the monster gazes at the flame with wide eyes and open mouth. its pose and expression convey a sense of innocence and playfulness, as if it is exploring the world around it for the first time. the use of warm colors and dramatic lighting further enhances the cozy atmosphere of the image.",annotated,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/2004135.mp4,"Early in the morning a shark swimming under water trying to catch the fish, fish is swimming away from the shark and shark trying to catch it looking on it.  ",annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/4004708.mp4,"In Harry Potter, wizards use wands to attack each other remotely, emitting green and red light waves through the wands  ",annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/6003436.mp4,"a scene in a room where there is 1 white dog and 1 brown chair. Description of dog: looks like a mix between a maremma and a golden retriever and it is standing on the chair. Description of that chair: luxury leather chair, angular. The dog stands on the seating part of the chair. The dog is barking. there is a window on the left. the dog is looking in the direction of the window.  ",annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/6001719.mp4,"A woman is being followed by a man. Night. European city.  Raining. 16k, cinematic, moody, warm lighting. Photorealistic quilty.  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.0,0.0
+train/videos_annotated/8000628.mp4,animation male high school student open his room door and turn on the lights  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.0,0.0
+train/videos_annotated/3000213.mp4,Epinastic movements of a flower bud.  ,annotated,0.6666666666666666,0.0,0.3333333333333333,0.0,0.0
+train/videos_annotated/4001835.mp4,fashion lookbook store clothes model walking street  ,annotated,0.6666666666666666,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/8003718.mp4,"A pretty girl is walking backwards down a busy street，camera following, smiling  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/3000311.mp4,"The contours of the runway transform into a feminine silhouette, walking confidently  ",annotated,0.3333333333333333,0.0,0.6666666666666666,0.0,0.0
+train/videos_annotated/1000649.mp4,"Psychological thriller about love, longing and loneliness, set in a foggy town on the edge of the world. inspired by Silent Hill series.  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/6003765.mp4,"WHAIE a reunion in the deep, Family reunited,  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.0,0.0
+train/videos_annotated/4004628.mp4,"red house with alot of candy cane, suddenly a cat came  ",annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.3333333333333333,0.6666666666666666
+train/videos_annotated/1000917.mp4,"a girl goes to a meeting, her hair is developing and it’s snowing  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/1002982.mp4,a dragon having a cup of tea with a mouse  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/1003989.mp4,an old tv surfing in desert  ,annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/3002663.mp4,"cinematic , film still from Art house film, pinhole camera , a woman in a dressing gown talking to two aliens  ",annotated,0.0,0.0,0.6666666666666666,0.0,0.0
+train/videos_annotated/3002337.mp4,"black and white static, random flashing colors  ",annotated,0.6666666666666666,0.0,0.6666666666666666,0.0,0.0
+train/videos_annotated/4004691.mp4,detailed animation of a mechanical robot  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_real/p007755.mp4,performers walk backwards in a line,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/2000365.mp4,a dog hitting 345 yards golf shot  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/2005517.mp4,make a video of how an electric windmill works in the future  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/1002507.mp4,"train is driving in desert, clouds are moving, wind is blowing  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.0,0.0
+train/videos_annotated/2001861.mp4,triangular modern house tent under soft rain  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/7003472.mp4,a scene from baby shark rhyme video  ,annotated,0.6666666666666666,0.0,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_real/p001703.mp4,camera goes under the water,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/6001347.mp4,encrypt into a hyper realistic desert  Message: Muscular ant (Font: COMICS)  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/0000272.mp4,like a boy boy studyung in his room in a anime style  ,annotated,0.6666666666666666,0.0,0.0,0.6666666666666666,0.6666666666666666
+train/videos_annotated/3001119.mp4,Deepl translation provider logo moving around  ,annotated,0.3333333333333333,0.0,0.6666666666666666,0.0,0.0
+train/videos_annotated/6000042.mp4,"a boy sitting in his appartment working, nice view, night  ",annotated,0.0,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/6004593.mp4,a crocodile dragged a girl into water . girl wearing skirt and tshirt  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/0002970.mp4,"smoke billowing out of window building on fire with fireman spraying water, in the style of realistic 8K  ",annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/1004822.mp4,harry potter and ron in forest  ,annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/4003212.mp4,"One day, while exploring the rocky shores, she spotted a shimmering tail disappearing beneath the waves)  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0,0.3333333333333333
+train/videos_annotated/9000103.mp4,"An astronaut flying in space by Hokusai, in the style of Ukiyo",annotated,0.3333333333333333,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/7001503.mp4,An animated drop of ink as a character in the game  ,annotated,0.3333333333333333,0.0,0.6666666666666666,0.6666666666666666,0.3333333333333333

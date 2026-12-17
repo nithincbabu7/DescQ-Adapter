@@ -1,0 +1,51 @@
+v,prompt,source,gt_visual_quality,gt_temporal_consistency,gt_dynamic_degree,gt_text_to_video_alignment,gt_factual_consistency
+train/videos_annotated/2005647.mp4,a robot plays the synthesizer in the desert.  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/2001251.mp4,an old chinese lady walking through flowers  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/4003848.mp4,"dorothy with toto dog (wizard of oz) dancing walking along sparkling golden shiny yellow brick road leat to the Wizard of OZ castle, uhd, bright tones, happy, cinematic motion  ",annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/0003336.mp4,wealthy man looking at a distant explosion  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/3002490.mp4,"female hands fix gold watch, looking out a window ledge  ",annotated,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.3333333333333333
+train/videos_annotated/0004030.mp4,illustrated vector of a walking cartoon strawberry  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/0002082.mp4,frogs in a swamp  Message: Wednesday (Font: MODERN)  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/4001131.mp4,The inside of the tunnel is beautifully illuminated with illumination Everything moves like an anime illustration  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/7001531.mp4,baby deer playing with mom deer with wind  ,annotated,0.3333333333333333,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.6666666666666666
+train/videos_annotated/3004382.mp4,Apex began to feel a sense of unease beneath the waves.  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_real/p006650.mp4,first see guy in the white hats face,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/1001861.mp4,"dim lighting, and an air of mystery.horror,fearful  ",annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/1001303.mp4,a blue moody willow tree evolves into a snake with a thousand limbs climbing the ura boru tree revitalizing the ancient cosmos through kundalini magic  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/6002047.mp4,a beautiful sunset and a man sitting on the beach  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/0000126.mp4,"an angel with yellow wings, falling from the sky into a pink meadow  ",annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666
+train/videos_annotated/9000493.mp4,a stop sign,annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/3003065.mp4,"a shark attacks a beautiful girl in bikini, realistic, camera out of water, view from top, 4K  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/3004588.mp4,Destruction of rocks to fine sand in the prehistoric period  ,annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/6003584.mp4,"beautiful Switzerland snowfall mountain Jingle bells and clapping hands, Stomp and slide across the lands! Wobble like a snowman round, Christmas magic all around!  ",annotated,0.0,0.0,0.6666666666666666,0.0,0.0
+train/videos_annotated/7000479.mp4,"Children swinging on swings in the park, sliding down the slide, playing games, long shot,  3D animation  ",annotated,0.3333333333333333,0.0,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/1004980.mp4,a group of overweight people raising their hands asking questions in workout gear no deformed hands or faces  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/2005901.mp4,"A woman wearing black leather jacket is riding a motorcycle, holding a gun in her hand. Behind her are a group of chasing police cars and helicopters. In front of her is a bridge and an explosion. Modern, Los Angeles, action movie.  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/2006118.mp4,"Many giants and humans are standing, wearing futuristic armor, looking at the sunset.  ",annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_real/p003881.mp4,the bus is moving forward,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/0003486.mp4,"Timmy,Sarah and whiskers known for their love of mysteries and the supernatural.One foggy October morning, they received a mysterious letter. cartoon look  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_annotated/4001577.mp4,"The same boy walking barefoot through fields, his gaze fixed on the distant horizon.  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/8001807.mp4,Jacopo Pontormo animation of a woman eating a red apple  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/1004988.mp4,christmas tree on the sea image:  ,annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/1006219.mp4,man delivering an order by bicycle through the city in cartoon format  ,annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/1004528.mp4,750s dancers red and white garments riding a lowrider in the bronxr gloomy dark horror scary occult film  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_annotated/2006693.mp4,"Wide shot of the village bathed in warm sunlight, showcasing the idyllic scenery and peaceful life of the villagers. (Style: Watercolor, warm tones)  ",annotated,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/6002540.mp4,"One sunny morning, four best friends, Lily, Sam, Mia, and Ben, decided to venture deeper into the Magic Forest than ever before.One sunny morning, four best friends, Lily, Sam, Mia, and Ben, decided to venture deeper into the Magic Forest than ever before.  ",annotated,0.0,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/8000226.mp4,"some stone hit a hatch on the asphalt, camera from bottom to top  ",annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0
+train/videos_real/p004518.mp4,the woman in the santa costume start rocking back and forth.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/7002060.mp4,One day the farmer fell very ill  ,annotated,0.0,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/3005973.mp4,"wide angle,cafe shop,outside snowing,night, no car, inside looking to outside  ",annotated,0.3333333333333333,0.6666666666666666,0.3333333333333333,0.3333333333333333,0.6666666666666666
+train/videos_annotated/0000639.mp4,A man jumping on top of a pallet in a warehouse  ,annotated,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.3333333333333333,0.6666666666666666
+train/videos_annotated/4001580.mp4,sqaud of mini toy knights marching through a toy forest with the castle far away  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666
+train/videos_annotated/3004830.mp4,a korean handsome young walkin to the school anime style kpop  ,annotated,0.0,0.0,0.6666666666666666,0.3333333333333333,0.3333333333333333
+train/videos_real/p003246.mp4,the camera zooms out on the rainy window.,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/6001886.mp4,a bear DJ playing music behind his console  ,annotated,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/7004120.mp4,"a man driving a car in a deserted spooky road in haunted dark forest, hyper realistic, cinematic color grading, ar 16:9  ",annotated,0.0,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/3005026.mp4,futuristic coffee mill  Message: coffe (Font: MODERN)  ,annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.3333333333333333
+train/videos_annotated/8002208.mp4,"Strong wind blowing trees, leaves falling, thunder and lightning  ",annotated,0.0,0.3333333333333333,0.6666666666666666,0.0,0.3333333333333333
+train/videos_annotated/0005721.mp4,amazon rainforest in the mist  Message: ShopArt (Font: MODERN)  ,annotated,0.6666666666666666,0.6666666666666666,0.0,0.6666666666666666,0.3333333333333333
+train/videos_real/p008810.mp4,child moves to bass drum,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/6004742.mp4,stone cold steve austin with a mullet driving in downtown dallas in a red pick up truck  ,annotated,0.0,0.3333333333333333,0.6666666666666666,0.0,0.0
+train/videos_real/p004601.mp4,person in red shirt is most visible,real,1.0,1.0,1.0,1.0,1.0
+train/videos_annotated/5000315.mp4,"futuristic 2050 online shop for summer dresses , g s 22 , cinematic, camera rotate  ",annotated,0.6666666666666666,0.0,0.6666666666666666,0.6666666666666666,0.0
+train/videos_annotated/4003149.mp4,"krampus on the roof of a house, night, winters, disturbing and nightmarish atmosphere, hyperrealistic  ",annotated,0.3333333333333333,0.6666666666666666,0.6666666666666666,0.3333333333333333,0.6666666666666666

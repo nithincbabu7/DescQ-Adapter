@@ -1,0 +1,501 @@
+v,prompt,gt_quality,gt_alignment
+Allvideos/Allegro/01645.mp4,A bigfoot is performing ballet in a theater.,0.7113449930351339,0.722114877920253
+Allvideos/Allegro/01554.mp4,A sheep is knitting a scarf in a barn.,0.5068874787184646,0.2796416652028807
+Allvideos/Pyramid/02804.mp4,Close up of doctor hands using laptop at medical office with stethoscope in the foreground,0.6030026311716453,0.7540839627612858
+Allvideos/VideoCrafter1/00131.mp4,a video of a bowl and a pizza,0.5997523603157406,0.9541542244862112
+Allvideos/Latte/01114.mp4,"A small bird perched on a branch, watching the darkening sky with worry as an approaching storm looms on the horizon.",0.5263891038538926,0.7071842613736169
+Allvideos/Text2Video-Zero/01302.mp4,Wide-angle view of a massive waterfall cascading down into a clear blue pool.,0.484135582727132,0.5819427366941858
+Allvideos/Allegro/02037.mp4,A person pours a cup of coffee from a bottle and then pours the coffee back to the bottle.,0.7240365268534282,0.3560512910591955
+Allvideos/ModelScope/01306.mp4,"First-person view of a person walking through a crowded market, with stalls selling colorful fruits and vegetables.",0.3525770004643244,0.3569295626207623
+Allvideos/ZeroScope/02309.mp4,the toy bulldozer moves around,0.5243770314192849,0.7971192692780608
+Allvideos/ZeroScope/00961.mp4,a video of people carrying a bottle,0.3369447453954496,0.1800456701212015
+Allvideos/Allegro/02283.mp4,a horse is eating,0.5944900170252282,0.7702441594941156
+Allvideos/Tune-A-Video/00025.mp4,a video of sunglasses,0.4363101687045349,0.720182680484806
+Allvideos/LWM/00900.mp4,"a video of word ""FRIEND""",0.196873548986225,0.1545757948357632
+Allvideos/LTX/02729.mp4,a person pours wine into a pot on the floor,0.5523912707011298,0.4654839276304233
+Allvideos/CogVideo/02834.mp4,Close up footage rain drops falling on thatched roof with green nature mountain background.,0.5612134344528711,0.3411206745125593
+Allvideos/Pyramid/01578.mp4,A snake is designing holographic fashion at a futuristic runway show in a neon-lit city.,0.8274260950317287,0.7082381872474969
+Allvideos/LTX/00546.mp4,a video of a brown dining table and a white suitcase,0.4596811639065161,0.2202705076409626
+Allvideos/NOVA/00110.mp4,a video of a toothbrush and a carrot,0.4578238662745705,0.7539083084489725
+Allvideos/VideoCrafter1/02331.mp4,the clip shows views from a moving vehicle,0.2877263581488934,0.3709819076058318
+Allvideos/Tune-A-Video/01627.mp4,A unicorn is painting a mural on a city wall.,0.2346386008357839,0.2211487792025294
+Allvideos/CogVideo/01413.mp4,"A mysterious view of Stonehenge during the summer solstice, with the sun aligning perfectly with the ancient stones.",0.8269617706237425,0.9260495345160724
+Allvideos/Tune-A-Video/01077.mp4,"A firefighter in an orange fire suit carries a hose, their shaved black hair visible under their helmet.",0.4325955734406439,0.7489899877041982
+Allvideos/Allegro/00794.mp4,a line drawing video of a microwave,0.3250270855904659,0.2784120850166872
+Allvideos/Wan2.1/02729.mp4,a person pours wine into a pot on the floor,0.8675127689212195,0.8577200070261726
+Allvideos/Pyramid/00821.mp4,an oil painting video of a clock,0.9342207088685962,0.9251712629545056
+Allvideos/Animate/01673.mp4,Escalator steps materialize from below and disappear upward into machinery.,0.4929577464788732,0.5454066397330055
+Allvideos/NOVA/00752.mp4,a video of at the bus stop,0.5971211886704845,0.8308448972422273
+Allvideos/Tune-A-Video/00674.mp4,a video of a ceramics spoon,0.364339885466646,0.7226418408571932
+Allvideos/VideoCrafter2/02397.mp4,ship in the sea,0.792137440024764,0.9696118039697876
+Allvideos/Tune-A-Video/00260.mp4,a video of two wine glasses,0.4700510756848784,0.7676093448094152
+Allvideos/Wan2.1/00637.mp4,a video of a star vase,0.8450704225352111,0.3419989460741262
+Allvideos/NOVA/01009.mp4,"A boy in a gray sweater stands by the window, his curly dark brown hair framed by the soft light.",0.452406748181396,0.5211663446337608
+Allvideos/CogVideo/00249.mp4,a video of four tvs,0.2655935613682092,0.2949235903741438
+Allvideos/Allegro/00568.mp4,a video of a red cup and a pink handbag,0.7125831914564309,0.6012647110486564
+Allvideos/VideoCrafter2/00518.mp4,a video of an orange skateboard and a pink bowl,0.5376876644482279,0.4103284735640261
+Allvideos/Lavie/02134.mp4,a white man in a suit is reluctantly saluting something,0.2320074291905278,0.4941155805375022
+Allvideos/LVDM/02623.mp4,The mechanic finishes repairing the car and then test-drives it around the block.,0.3052159108497136,0.3102055155454067
+Allvideos/ModelScope/02541.mp4,Sand swirls in the desert wind.,0.2869524841355827,0.3427015633233796
+Allvideos/LWM/01665.mp4,Tumbleweeds roll erratically from right to left across a desert highway.,0.3513388020430274,0.2808712453890743
+Allvideos/LWM/01345.mp4,"Side view of a high-speed train passing through the countryside, with fields stretching out on either side.",0.3148119486147656,0.7377481117161427
+Allvideos/ModelScope/00610.mp4,a video of a rectangle sandwich,0.5776195635350565,0.6344633760758829
+Allvideos/Text2Video-Zero/01916.mp4,"A video of a dramatic scene in a movie where a person is stabbed in a dark alley, with the attacker hidden in shadows, adding an intense, suspenseful mood.",0.4055099829747717,0.3571052169330758
+Allvideos/LTX/02450.mp4,there is a black suit man is walking out of the room,0.7169168859309705,0.6637976462322152
+Allvideos/NOVA/01665.mp4,Tumbleweeds roll erratically from right to left across a desert highway.,0.3867822318526544,0.3105568241700333
+Allvideos/Allegro/02390.mp4,an explorer underwater capturing the habitats and lifeforms under water  it is so fascinating that there are lots of varieties of fishes and other organisms,0.5695712737966259,0.6133848585982787
+Allvideos/ModelScope/00435.mp4,a video of a cat below a backpack,0.4893979260176443,0.4797119269278061
+Allvideos/LWM/02026.mp4,An angry rabbit is chasing a wolf on the grass.,0.1448692152917505,0.1115404883189882
+Allvideos/VideoCrafter2/00652.mp4,a video of a leather model motorcycle,0.7775886085745239,0.9404531881257684
+Allvideos/Tune-A-Video/02754.mp4,the hand is holding a large flashlight,0.2699272558427488,0.2160548041454418
+Allvideos/Latte/02006.mp4,A cat is driving a car.,0.287262033740907,0.2522395924819955
+Allvideos/LWM/02015.mp4,The moon is spnning very fast around the earth.,0.4768611670020121,0.3541190936237485
+Allvideos/LVDM/02988.mp4,Close-up of sparkling champagne trays. cold champagne slow motion,0.3196099674972914,0.6673107324784824
+Allvideos/Text2Video-Zero/02069.mp4,an asian athlete is smiling and turning his head.,0.5212815353660424,0.3683470929211313
+Allvideos/LTX/00716.mp4,a video of a ceramics bottle,0.7277511221173193,0.7707711224310557
+Allvideos/Lavie/00811.mp4,a cartoon video of a vase,0.7091781457978641,0.890918672053399
+Allvideos/LTX/01090.mp4,"A couple holds hands, their faces soft with affection and love as they walk through a blooming garden together.",0.4312026002166847,0.3065167749868259
+Allvideos/Animate/01177.mp4,"Two elderly people sit together on a park bench, holding hands with a deep sense of love and companionship, watching the sunset.",0.8210803281225816,0.8522747233444582
+Allvideos/Wan2.1/00577.mp4,a video of an irregular scissors,0.8077696950936387,0.8594765501493061
+Allvideos/VideoCrafter2/01611.mp4,"A llama is the captain of a spaceship, navigating through asteroid fields while sipping tea in the captain's chair.",0.4654078316050147,0.3957491656420165
+Allvideos/Tune-A-Video/00703.mp4,a video of a wooden snowboard,0.3538151988856214,0.3681714386088178
+Allvideos/NOVA/02670.mp4,batman arkham knight - screenshot,0.7447763504101533,0.7842965044791849
+Allvideos/LVDM/00322.mp4,a video of a purple backpack,0.4576690914719084,0.4623221500087827
+Allvideos/VideoCrafter2/02155.mp4,five women work their legs out as they rock back and forth in various positions.,0.4753134189753908,0.3402424029509925
+Allvideos/Animate/00049.mp4,a video of a potato,0.5231388329979879,0.7714737396803093
+Allvideos/VideoCrafter2/00824.mp4,a line drawing video of a train,0.8249496981891348,0.9548568417354648
+Allvideos/Hotshot-XL/01154.mp4,"A person presses their fingers to their temple in stress, their eyes furrowing deeply with worry as they talk on the phone.",0.6944745395449621,0.8436676620411032
+Allvideos/Latte/01314.mp4,"Side view of a truck loaded with hay, driving through a rural farm road with mountains in the distance.",0.574524067481814,0.3667662041103109
+Allvideos/Hotshot-XL/02545.mp4,Fog envelops the valley in the early morning.,0.7791363566011454,0.9116458809063762
+Allvideos/Lavie/02477.mp4,a girl is talking and then applying lipstick,0.5649280297167621,0.9060249429123486
+Allvideos/CogVideo/01334.mp4,"Side view of a large wolf running through the snow in a dense forest, its breath visible in the cold air.",0.6952484135582727,0.8301422799929737
+Allvideos/Wan2.1/00700.mp4,a video of a glass stop sign,0.628385698808234,0.1248902160548041
+Allvideos/Animate/02981.mp4,Cute little beige dog sits near window and looks at falling rain drops extreme close view slow motion. concept domestic dog,0.7122736418511066,0.6803091515896716
+Allvideos/VideoCrafter1/01375.mp4,The early morning light casting long shadows over the stone temples of Angkor Wat in Cambodia.,0.3296703296703296,0.7256279641665204
+Allvideos/Allegro/02166.mp4,man is looking at photos on a phone.,0.5386163132642006,0.7848234674161251
+Allvideos/Animate/00769.mp4,a video of on the farm,0.8246401485838106,0.892323906551906
+Allvideos/Hotshot-XL/01031.mp4,"A musician in black glasses plays the violin on stage, their long dark brown hair swaying as they move.",0.4322860238353196,0.7834182329176181
+Allvideos/LVDM/00166.mp4,a video of a computer mouse and a spoon,0.4284166537687664,0.3258387493412963
+Allvideos/Allegro/01568.mp4,A dolphin is surfing waves made of stardust in a galaxy filled with glowing planets.,0.6752824640148585,0.7085894958721238
+Allvideos/LTX/00636.mp4,a video of a triangle couch,0.3968425940256926,0.386439487089408
+Allvideos/CogVideo/02041.mp4,two young women are stood kissing each other,0.8289738430583501,0.845951168101177
+Allvideos/Lavie/00378.mp4,a video of a fork above a hair drier,0.4443584584429655,0.2485508519234147
+Allvideos/Animate/00536.mp4,a video of a yellow suitcase and a brown bus,0.682092555331992,0.4942912348498156
+Allvideos/Text2Video-Zero/01947.mp4,"A sheep is sitting in a cozy barn, knitting a colorful scarf with its wool. The barn is filled with soft, golden light from the setting sun filtering through the wooden beams. The sheep's hooves are surprisingly nimble as it works the needles, creating intricate patterns of red, green, and blue. Around the barn, other animals—chickens, goats, and a curious donkey—watch in awe as the sheep continues its craft, a gentle hum filling the air as it knits.",0.3480885311871228,0.2506587036711751
+Allvideos/LWM/01863.mp4,"A video of a fresh orange carrot resting on a wooden cutting board, with the green leafy top still attached. The sunlight is streaming in, illuminating the carrot's vibrant color and texture.",0.08079244698963,0.0804496750395222
+Allvideos/ModelScope/02845.mp4,Aerial flying in place with cityscape sunset view.,0.369292679151834,0.4800632355524329
+Allvideos/ModelScope/01433.mp4,"The ancient city of Petra, with the Treasury carved into the rose-red rock, bathed in the warm glow of the morning sun.",0.4958984677294536,0.7256279641665204
+Allvideos/Tune-A-Video/02798.mp4,Background - sunset  landscape beach,0.3468503327658256,0.6499209555594591
+Allvideos/LTX/01744.mp4,"A worker lifts a heavy box upward with a crane, then moves it right into position.",0.2703915802507352,0.2812225540137011
+Allvideos/Allegro/01215.mp4,a dog is not barking. It is sitting quietly.,0.7574678842284476,0.5360969611803971
+Allvideos/ModelScope/00806.mp4,a realistic video of a carrot,0.4587525150905432,0.5418935534867382
+Allvideos/Text2Video-Zero/00731.mp4,a video of a glass fork,0.4355362946912243,0.1528192517126295
+Allvideos/LWM/01193.mp4,a shoe rack without any pairs of shoes on it,0.3305989784863024,0.294572281749517
+Allvideos/Hotshot-XL/02857.mp4,First-person view. quad biking. road land vehicle taking tourists on desert dune,0.5019346850332765,0.4089232390655191
+Allvideos/LWM/01162.mp4,"A woman nervously taps her foot, her eyes darting between the clock and her phone as she waits for a response to an urgent message.",0.2875715833462312,0.3676444756718777
+Allvideos/NOVA/01850.mp4,a video of two white bikes and three pink cars,0.5342826187896611,0.3119620586685404
+Allvideos/ModelScope/01388.mp4,The symmetrical peak of Mount Taranaki rising above the lush green countryside of New Zealand.,0.4372388175205076,0.6304233268926753
+Allvideos/VideoCrafter1/01334.mp4,"Side view of a large wolf running through the snow in a dense forest, its breath visible in the cold air.",0.4674199040396224,0.7839451958545582
+Allvideos/LWM/00596.mp4,a video of a triangle tv remote,0.2511995047206314,0.2496047777972949
+Allvideos/Lavie/01470.mp4,a face video with curtain bangs and an anger emotion,0.6006810091317134,0.812928157386264
+Allvideos/Tune-A-Video/01527.mp4,"a face video with a smiling mouth, large eyes, and curly hair",0.507197028323789,0.5738626383277711
+Allvideos/LTX/00265.mp4,a video of two teddy bears,0.6370530877573131,0.5949411558053752
+Allvideos/Hotshot-XL/01451.mp4,"a face video with long hair, arched eyebrows, and short nose",0.3021204147964711,0.4314069910416301
+Allvideos/Wan2.1/01734.mp4,"A race car speeds forward, then drifts left into a sharp turn.",0.7741835629159572,0.8160899350079044
+Allvideos/VideoCrafter2/00220.mp4,a video of three oranges,0.9255533199195172,0.3258387493412963
+Allvideos/VideoCrafter2/00086.mp4,a video of a drone,0.5222101841820153,0.8289126998067803
+Allvideos/Allegro/02010.mp4,A blue horse is running in the field.,0.6995821080328123,0.7714737396803093
+Allvideos/NOVA/00090.mp4,a video of a pendulum,0.2552236495898468,0.2785877393290006
+Allvideos/CogVideo/00883.mp4,"a video of phrase ""Time is money""",0.2296858071505959,0.1696820656947128
+Allvideos/Pyramid/00735.mp4,a video at the swimming pool,0.7475622968580715,0.8341823291761813
+Allvideos/Wan2.1/01755.mp4,Underwater view of Christ the Redeemer Statue.,0.5995975855130785,0.3398910943263657
+Allvideos/Animate/00396.mp4,a video of a suitcase right of a boat,0.732394366197183,0.2842086773230282
+Allvideos/Tune-A-Video/02758.mp4,an asian news broadcast shows an image of a building with a fence,0.3326110509209101,0.5594589847180749
+Allvideos/Tune-A-Video/00710.mp4,a video of a rubber spoon,0.3330753753288965,0.4814684700509398
+Allvideos/NOVA/01235.mp4,there are no mountains in this region. The terrain is flat.,0.661352731775267,0.3098542069207799
+Allvideos/VideoCrafter2/00306.mp4,a video of a brown computer keyboard,0.7286797709332921,0.7396803091515898
+Allvideos/Allegro/01449.mp4,"a face video with round eyes, wearing necklace",0.7932208636433988,0.8301422799929737
+Allvideos/VideoCrafter1/00019.mp4,a video of a guitar,0.5752979414951246,0.5404883189882312
+Allvideos/Animate/00648.mp4,a video of a leather model truck,0.7438477015941805,0.7416125065870368
+Allvideos/LVDM/01289.mp4,"Wide-angle view of a sprawling vineyard, with rows of grapevines extending as far as the eye can see.",0.2838569880823403,0.7380994203407694
+Allvideos/LTX/01940.mp4,"A majestic dragon perched atop the Great Pyramid, its scales shimmering under the bright sun. Its wings are spread wide, casting long shadows across the ancient stone. The dragon's eyes glow fiercely as it surveys the desert below, while the pyramid stands as a timeless monument beneath it, with the clear blue sky stretching endlessly in every direction.",0.470670174895527,0.6146144387844722
+Allvideos/CogVideo/00739.mp4,a video on the stage,0.6573285869060517,0.8661514140172143
+Allvideos/Latte/01024.mp4,"A woman in a white blouse stands in the garden, her straight brown hair neatly tucked behind her ears.",0.7348707630397772,0.6304233268926753
+Allvideos/NOVA/02144.mp4,a large crowd of young people are cheering at a concert.,0.3516483516483516,0.8282100825575267
+Allvideos/LVDM/01944.mp4,"A face with large, round eyes that shine with curiosity and warmth. The eyes are the focal point, drawing attention with their wide, open look, full of expression. A delicate necklace rests gracefully around the neck, its small charm adding a subtle but charming touch to the video. The soft glow of the necklace contrasts with the brightness of the eyes, creating a harmonious balance of features.",0.0985915492957746,0.096609871772352
+Allvideos/Allegro/02474.mp4,a volcano erupting and then zombies fighting,0.73579941185575,0.6432460916915512
+Allvideos/Animate/00914.mp4,"a video of word ""HELP""",0.2316978795852035,0.2350254698752854
+Allvideos/Wan2.1/01097.mp4,"A stormy sky with dark clouds, thunder crackling as a tree bends under the powerful winds, symbolizing anger in nature.",0.8323788887169169,0.8331284033023011
+Allvideos/LWM/01951.mp4,"A squirrel is riding a skateboard through a park, effortlessly gliding across the smooth pavement. The squirrel, with its bushy tail streaming behind, leans into the turns with a look of pure joy on its face. It wears tiny sunglasses and a bright red helmet, showing off impressive tricks as it zooms past trees, benches, and fountains. Other park-goers—rabbits, birds, and even a confused dog—watch in awe as the squirrel performs flips and spins, leaving a trail of laughter in its wake.",0.0645410927101068,0.1113648340066748
+Allvideos/VideoCrafter2/00265.mp4,a video of two teddy bears,0.8408915028633338,0.955559458984718
+Allvideos/LTX/02861.mp4,Palm trees sway from the wind on the beach. close up,0.5036372078625599,0.7700685051818024
+Allvideos/Pyramid/02958.mp4,Flying very fast low to river,0.748336170871382,0.7219392236079396
+Allvideos/Lavie/02611.mp4,"The solar eclipse stood frozen in a static view, a rare celestial occurrence.",0.822782850951865,0.9541542244862112
+Allvideos/ModelScope/01521.mp4,"a face video with a fear emotion, arched eyebrows, and a bob cut hairstyle",0.4027240365268534,0.3367293167047251
+Allvideos/LVDM/02894.mp4,Happy creative team with computers and folder discussing project in loft shared space.,0.3389568178300572,0.5088705427718252
+Allvideos/LVDM/00315.mp4,a video of a pink cell phone,0.3174431202600216,0.282627788512208
+Allvideos/Tune-A-Video/01051.mp4,"An artist in a white apron mixes paint, their messy blonde hair falling into their eyes as they focus on their canvas.",0.3547438477015942,0.6172492534691728
+Allvideos/Pyramid/01674.mp4,Ski lift chairs ascend the mountain while empty chairs descend the opposite cable.,0.8464633957591704,0.8322501317407343
+Allvideos/LVDM/02440.mp4,badminton players in pink and purple leave the green court after the round,0.2869524841355827,0.2815738626383278
+Allvideos/ModelScope/01345.mp4,"Side view of a high-speed train passing through the countryside, with fields stretching out on either side.",0.4038074601454883,0.6439487089408045
+Allvideos/ZeroScope/01467.mp4,a face video with pinched nose and straight hair,0.0465872156013001,0.0804496750395222
+Allvideos/VideoCrafter1/02477.mp4,a girl is talking and then applying lipstick,0.3007274415725119,0.5634990339012823
+Allvideos/Lavie/02133.mp4,the man is playfully posing in a coat.,0.8492493422070888,0.9146320042157036
+Allvideos/Lavie/00448.mp4,a video of a truck left of a baseball bat,0.5212815353660424,0.2323906551905849
+Allvideos/Pyramid/01715.mp4,A helicopter hovers just above the ground before moving steadily forward.,0.7566940102151369,0.7510978394519587
+Allvideos/Pyramid/00164.mp4,a video of a traffic light and a backpack,0.7111902182324717,0.7377481117161427
+Allvideos/Tune-A-Video/02560.mp4,"Tiny grapevine in a vineyard during spring at dawn, macro shot on vines swaying gracefully in the wind. Slow motion.",0.2179229221482742,0.3534164763744951
+Allvideos/LWM/01091.mp4,"A person stands frozen in fear, their wide eyes and pale face showing alarm as they look into the shadows ahead.",0.2145178764897074,0.2561039873528896
+Allvideos/Tune-A-Video/01066.mp4,"A photographer in a brown vest crouches down to take a shot, their short black hair hidden under a cap.",0.414332146726513,0.553311083787107
+Allvideos/Text2Video-Zero/01167.mp4,"A person jumps back in surprise, their hand flying to their mouth as they discover an unexpected surprise in their mailbox.",0.3360160965794769,0.4141928684349201
+Allvideos/CogVideo/01288.mp4,"Underwater view of a school of fish swimming through a vibrant coral reef, with rays of light streaming down from the surface.",0.7416808543569108,0.7814860354821711
+Allvideos/Animate/02978.mp4,Two girls throw stones into the water. slow motion.,0.5574988391889801,0.3607939574916565
+Allvideos/Hotshot-XL/01756.mp4,Low-angle view of Mount Fuji.,0.6045503791982666,0.7679606534340419
+Allvideos/ModelScope/00693.mp4,a video of a metallic sink,0.5574988391889801,0.8357632179870017
+Allvideos/LWM/00783.mp4,a video of on the road,0.2532115771552391,0.2206218162655893
+Allvideos/Hotshot-XL/02007.mp4,A horse is driving a car.,0.3443739359232317,0.6031969084841035
+Allvideos/Wan2.1/00874.mp4,an oil painting video of a motorcycle,0.7929113140380747,0.4493237308975936
+Allvideos/Animate/00614.mp4,a video of a linear tie,0.0465872156013001,0.0804496750395222
+Allvideos/Wan2.1/02255.mp4,a man talks and makes a v sign with his hand,0.5095186503637208,0.1652907078868786
+Allvideos/Lavie/00664.mp4,a video of a leather knife,0.3951400711964092,0.3263657122782365
+Allvideos/LVDM/00623.mp4,a video of a sphere cake,0.4720631481194861,0.3862638327770947
+Allvideos/Tune-A-Video/02736.mp4,"a woman's tight pants with two photos, one showing her wearing the pants and the other showing her with a shirt",0.4093793530413249,0.3711575619181451
+Allvideos/VideoCrafter1/01592.mp4,"A polar bear is the king of a snow-covered kingdom, holding court in a palace made of shimmering ice and snowflakes.",0.4126296238972294,0.3290005269629369
+Allvideos/Tune-A-Video/01944.mp4,"A face with large, round eyes that shine with curiosity and warmth. The eyes are the focal point, drawing attention with their wide, open look, full of expression. A delicate necklace rests gracefully around the neck, its small charm adding a subtle but charming touch to the video. The soft glow of the necklace contrasts with the brightness of the eyes, creating a harmonious balance of features.",0.3163596966413867,0.2808712453890743
+Allvideos/ZeroScope/00318.mp4,a video of a black bicycle,0.561058659650209,0.7718250483049359
+Allvideos/LTX/02179.mp4,a white bird kissed a green bird.,0.2205540937935304,0.2346741612506588
+Allvideos/Pyramid/00718.mp4,a video of a wooden spoon,0.8987772790589691,0.9553838046724048
+Allvideos/Allegro/01508.mp4,"a face video with large eyes, a bob cut hairstyle, and straight eyebrows",0.7288345457359543,0.7990514667135078
+Allvideos/LVDM/02793.mp4,A mountain stream,0.3781148429035753,0.7827156156683648
+Allvideos/LVDM/00684.mp4,a video of a ceramics bowl,0.4237734096889027,0.7881608993500789
+Allvideos/Tune-A-Video/00390.mp4,a video of a dining table right of an oven,0.3346231233555177,0.3583347971192693
+Allvideos/Text2Video-Zero/02459.mp4,a man is jumping out of a metal box that hold a sports car,0.4195944900170252,0.32706832952749
+Allvideos/Allegro/00543.mp4,a video of a red stop sign and a blue book,0.6444822782850952,0.6065343404180573
+Allvideos/Latte/01354.mp4,an elephant walking on the Great Wall,0.3346231233555177,0.6581767082381873
+Allvideos/NOVA/01756.mp4,Low-angle view of Mount Fuji.,0.8091626683175979,0.9091867205339892
+Allvideos/Text2Video-Zero/02214.mp4,a person runs weird and then falls off the treadmill,0.2871072589382448,0.3416476374494994
+Allvideos/Allegro/02820.mp4,Aerial uhd 4k view. mid-air flight over fresh and clean mountain river at sunny summer morning. green trees and sun rays on horizon. direct on sun,0.8100913171335707,0.9255225715791324
+Allvideos/Latte/00797.mp4,a watercolor video of a backpack,0.777433833771862,0.9385209906903216
+Allvideos/VideoCrafter2/01030.mp4,"A teacher in a white blouse stands at the blackboard, her curly brown hair tied back in a ponytail.",0.7427642779755456,0.9093623748463026
+Allvideos/VideoCrafter2/02471.mp4,a black man is looking at his watch and then takes out his smart phone,0.6047051540009286,0.3843316353416476
+Allvideos/ZeroScope/01339.mp4,"Side view of a cityscape at night, with skyscrapers illuminated and traffic moving along the streets below.",0.3059897848630243,0.6054804145441771
+Allvideos/ZeroScope/00989.mp4,a video of people holding a bicycle,0.2507351803126451,0.3834533637800809
+Allvideos/Allegro/00934.mp4,a video of people repairing a tv,0.5595109116235877,0.7344106797821888
+Allvideos/ModelScope/02279.mp4,a man is driving,0.5828819068255687,0.6945371508870545
+Allvideos/Tune-A-Video/01271.mp4,"Underwater view of a coral reef, with colorful fish swimming among the vibrant coral and rays of sunlight filtering through the water's surface.",0.5039467574678843,0.7834182329176181
+Allvideos/Wan2.1/00585.mp4,a video of an irregular dining table,0.8359387091781458,0.3430528719480063
+Allvideos/LTX/01577.mp4,"A sloth is meditating in a treehouse high in the clouds, surrounded by floating lotus flowers.",0.4050456585667853,0.6344633760758829
+Allvideos/CogVideo/00737.mp4,a video on the highway,0.5824175824175825,0.8658001053925873
+Allvideos/VideoCrafter1/02766.mp4,"the cover art for the new album, featuring a group of people with 3d glasses",0.3487076303977712,0.5959950816792552
+Allvideos/LTX/01603.mp4,"A cheetah is an Olympic runner, racing across a track made of rainbow-colored energy in a futuristic stadium.",0.2019811174740752,0.219040927454769
+Allvideos/Allegro/01932.mp4,"A horse stands in a vast, open field, its mane blowing gently in the wind, but there is no rider atop it. The reins hang loosely, swaying slightly, while the horse gazes into the horizon, alone and unburdened, as if waiting for someone to guide it.",0.5599752360315741,0.6822413490251187
+Allvideos/Lavie/00290.mp4,a video of a purple hair drier,0.6110509209100758,0.6708238187247497
+Allvideos/LTX/02163.mp4,a woman has her and behind her head then looks up,0.3527317752669865,0.31038116985772
+Allvideos/Latte/02328.mp4,an overhead view in a plane or helicopter looking down at landscape,0.5349017180003096,0.7033198665027228
+Allvideos/VideoCrafter2/00025.mp4,a video of sunglasses,0.808079244698963,0.9255225715791324
+Allvideos/Latte/02013.mp4,A green shark is swimming under the water.,0.6067172264355364,0.7906200597224662
+Allvideos/Wan2.1/01890.mp4,"A video of a ceramics model train, finely crafted with intricate details and painted in soft, earthy tones, showcasing the smooth, glossy texture of ceramic.",0.5401640612908218,0.7405585807131565
+Allvideos/Wan2.1/02763.mp4,a person being given a coronovirus injection by someone,0.808079244698963,0.8751097839451959
+Allvideos/Allegro/00079.mp4,a video of a geyser,0.6067172264355364,0.8450728965396102
+Allvideos/Tune-A-Video/00788.mp4,a video in the stadium,0.5054945054945055,0.8505181802213245
+Allvideos/Lavie/02403.mp4,two young girls playing with a horse,0.5961925398545117,0.3105568241700333
+Allvideos/VideoCrafter1/02733.mp4,"a book with the name ranges, learning lauterter",0.1307847082494969,0.170735991568593
+Allvideos/NOVA/01629.mp4,A griffin is playing chess with a wizard in a library.,0.69942733323015,0.6674863867907957
+Allvideos/Latte/00152.mp4,a video of a surfboard and a suitcase,0.5465098281999691,0.425610398735289
+Allvideos/ModelScope/01166.mp4,"A teenager's eyes widen in fear, their body tense as they hear a noise behind them in the dark alley.",0.4692772016715679,0.4923590374143685
+Allvideos/LTX/02096.mp4,a white man with white shirt is nodding and happy,0.2558427488004953,0.170735991568593
+Allvideos/Animate/01592.mp4,"A polar bear is the king of a snow-covered kingdom, holding court in a palace made of shimmering ice and snowflakes.",0.7362637362637362,0.7398559634639033
+Allvideos/Wan2.1/01272.mp4,"Global view of the Earth from the International Space Station, with the bright blue oceans and clouds clearly visible against the dark space backdrop.",0.8280451942423773,0.8744071666959425
+Allvideos/LWM/01723.mp4,"A butterfly flits upward, then hovers in place before fluttering back down.",0.3330753753288965,0.2943966274372036
+Allvideos/LWM/01856.mp4,a video of five red books and three black pens.,0.1309394830521591,0.1807482873704549
+Allvideos/Text2Video-Zero/01625.mp4,"A wolf is a guardian of an ancient, floating library, watching over knowledge stored in the clouds for centuries.",0.502399009441263,0.5845775513788865
+Allvideos/ModelScope/01782.mp4,a video of two yellow ducks swimming in a star-shaped pond,0.3886395294845999,0.2956262076233972
+Allvideos/Text2Video-Zero/00101.mp4,a video of a bench and a sports ball,0.334932672960842,0.2650623572808713
+Allvideos/ZeroScope/00528.mp4,a video of a green surfboard and an orange oven,0.3494815044110818,0.3258387493412963
+Allvideos/Lavie/01456.mp4,a face video with wavy blond hair,0.4360006190992107,0.5055331108378711
+Allvideos/LVDM/00750.mp4,a video of at the harbor,0.4932672960841974,0.7414368522747233
+Allvideos/Wan2.1/02351.mp4,a girl stands by some water wearing a yellow bikini top,0.9007893514935768,0.8285613911821537
+Allvideos/Pyramid/01402.mp4,"Vincent van Gogh painting sunflowers in his small studio, surrounded by vibrant yellow petals and his easel, with a thoughtful emotion.",0.7932208636433988,0.8283857368698402
+Allvideos/LTX/02634.mp4,The photographer finishes capturing the sunset and then packs up the camera.,0.6390651601919207,0.2929913929386966
+Allvideos/Wan2.1/02465.mp4,a man drives a woman in his car then takes a right turn,0.6200278594644792,0.2799929738275075
+Allvideos/NOVA/00585.mp4,a video of an irregular dining table,0.7596347314657174,0.7985245037765677
+Allvideos/Allegro/00293.mp4,a video of a green microwave,0.6139916421606563,0.7556648515721062
+Allvideos/LWM/02986.mp4,High angle of view of a fast boat in the middle of the ocean,0.0465872156013001,0.0804496750395222
+Allvideos/Pyramid/00648.mp4,a video of a leather model truck,0.7929113140380747,0.434217460038644
+Allvideos/Hotshot-XL/00164.mp4,a video of a traffic light and a backpack,0.5211267605633804,0.3258387493412963
+Allvideos/NOVA/00469.mp4,a video of a couch below a potted plant,0.5609038848475468,0.6133848585982787
+Allvideos/Tune-A-Video/00321.mp4,a video of a purple potted plant,0.5695712737966259,0.5417178991744248
+Allvideos/Text2Video-Zero/00668.mp4,a video of a wooden stop sign,0.3683640303358613,0.529422097312489
+Allvideos/LWM/02089.mp4,a man with a black hat is walking in the rain and he looks angry.,0.0465872156013001,0.095204637273845
+Allvideos/Latte/02779.mp4,motorcycle rider riding a scooter on the edge of a cliff,0.6902956198730847,0.6298963639557352
+Allvideos/Lavie/01252.mp4,a sky without any clouds drifting across.,0.5234483826033122,0.2207974705779026
+Allvideos/Text2Video-Zero/00657.mp4,a video of a ceramics model car,0.5019346850332765,0.4756718777445987
+Allvideos/Hotshot-XL/00199.mp4,a video of a baseball bat and a giraffe,0.4705154000928648,0.3258387493412963
+Allvideos/Wan2.1/00429.mp4,a video of a frisbee below a horse,0.7984832069339112,0.7734059371157563
+Allvideos/VideoCrafter1/00482.mp4,a video of a pink skateboard and a black train,0.3516483516483516,0.2789390479536273
+Allvideos/Lavie/02066.mp4,two girls are standing in the ocean when they become frightened of something in the water.,0.4536449466026931,0.381169857720007
+Allvideos/Animate/00885.mp4,"a video of word ""PEACE""",0.4197492648196873,0.2355524328122255
+Allvideos/ModelScope/01726.mp4,"A soccer player dribbles the ball forward, then shifts right to dodge a defender.",0.5321157715523913,0.4712805199367645
+Allvideos/Hotshot-XL/02211.mp4,a race car is racing on a race course.,0.5542485683330755,0.8643948708940804
+Allvideos/VideoCrafter2/02597.mp4,The crimson hues painted the horizon during the beach sunset.,0.7955424856833309,0.8661514140172143
+Allvideos/ModelScope/01570.mp4,"A horse is galloping across the moon, leaving trails of shimmering dust behind.",0.4050456585667853,0.491656420165115
+Allvideos/ZeroScope/01401.mp4,"Climbers nearing the summit of Mount Everest, battling harsh winds and thin air, with the snowy peak just ahead.",0.3708404271784554,0.4503776567714737
+Allvideos/Tune-A-Video/02410.mp4,two hand touching and then a man kissing a woman,0.2001238198421297,0.3578078341823292
+Allvideos/LTX/00938.mp4,a video of people making a sandwich,0.2997987927565392,0.3990865975759706
+Allvideos/ZeroScope/00920.mp4,a video of people teaching a person,0.0645410927101068,0.0804496750395222
+Allvideos/Wan2.1/02499.mp4,a group of llamas is slowly walking closer and closer,0.828664293453026,0.5327595292464431
+Allvideos/Text2Video-Zero/02120.mp4,a young asian woman is smiling and makes a gesture with her hands,0.5870608264974462,0.6731073247848234
+Allvideos/LTX/00241.mp4,a video of four donuts,0.0948769540318835,0.1552784120850167
+Allvideos/Wan2.1/01670.mp4,A surfer rides a curling wave's crest from right screen edge to left.,0.6915338182943817,0.4816441243632531
+Allvideos/Hotshot-XL/01266.mp4,"Aerial view of downtown Manhattan, but with Millennium Wheel next to the Statue of Liberty. The Great Pyramid is on a sandy island near the buildings.",0.5805602847856369,0.7038468294396627
+Allvideos/Allegro/00625.mp4,a video of an oval sink,0.568487850177991,0.7881608993500789
+Allvideos/LVDM/00228.mp4,a video of three hot dogs,0.4565856678532735,0.3822237835938873
+Allvideos/Tune-A-Video/01137.mp4,"A man's face turns red with anger, his fists clenched tightly at his sides as his eyes narrow in a furious glare.",0.52329360780065,0.5842262427542598
+Allvideos/CogVideo/01038.mp4,"A musician in a black t-shirt and sunglasses tunes their guitar, their long blonde hair falling over their face.",0.6376721869679617,0.8484103284735641
+Allvideos/Allegro/02505.mp4,slowly stirring the water into flour,0.6481968735489863,0.4310556824170034
+Allvideos/LWM/02039.mp4,A person first smiles happily and then suddenly burst into tears.,0.0965794768611669,0.1115404883189882
+Allvideos/Hotshot-XL/01630.mp4,A giant octopus is juggling beach balls at a carnival.,0.5078161275344374,0.757070086070613
+Allvideos/LVDM/01371.mp4,"The majestic Alhambra at sunset, with the intricate designs of the palace walls illuminated by the golden light.",0.3694474539544962,0.6652028807307221
+Allvideos/CogVideo/00110.mp4,a video of a toothbrush and a carrot,0.4921838724655625,0.3102055155454067
+Allvideos/Tune-A-Video/01035.mp4,"A boy in a yellow t-shirt plays in the park, his wavy brown hair tousled from running around.",0.4093793530413249,0.7823643070437379
+Allvideos/Wan2.1/02374.mp4,"a garden salad on a white plate, there are fresh green carrots and tomotoes, the camera zooms into the salad",0.8136511375947995,0.7916739855963464
+Allvideos/VideoCrafter1/02565.mp4,Morning sunlight evaporating dew on emerald-green grass around a solitary oak tree.,0.4692772016715679,0.4723344458106446
+Allvideos/Pyramid/02667.mp4,a boy holding a ball in his hand with one hand,0.8469277201671568,0.5849288600035131
+Allvideos/LWM/02961.mp4,Fashion portrait of two young girls in red neon light. slow motion.,0.3200742919052778,0.3398910943263657
+Allvideos/Lavie/02429.mp4,three people are driving vehicles on the road one is following the other,0.3663519579012537,0.3251361320920429
+Allvideos/VideoCrafter1/00755.mp4,a video of at the ice rink,0.2196254449775576,0.2234322852626032
+Allvideos/Allegro/01137.mp4,"A man's face turns red with anger, his fists clenched tightly at his sides as his eyes narrow in a furious glare.",0.5472837022132797,0.7994027753381345
+Allvideos/ZeroScope/02448.mp4,a kid getting out of a mini toy police car,0.5372233400402414,0.4004918320744774
+Allvideos/LTX/02657.mp4,a boy is holding up a calendar with the date in it,0.4678842284476087,0.384507289653961
+Allvideos/LTX/01893.mp4,"A sterile hospital room with medical equipment neatly arranged, a bed with a patient resting, and the soft buzz of machines monitoring vital signs in the background.",0.5243770314192849,0.4220973124890216
+Allvideos/VideoCrafter2/00033.mp4,a video of a ruler,0.338647268224733,0.6472861408747584
+Allvideos/ZeroScope/02626.mp4,A magician completes the trick and then takes a bow amid applause.,0.2847856368983129,0.399789214825224
+Allvideos/Lavie/01179.mp4,"A child jumps into a pile of autumn leaves, her face lighting up with pure joy as the leaves swirl around her.",0.5229840581953258,0.8520990690321447
+Allvideos/NOVA/00379.mp4,a video of a tie right of a baseball bat,0.3008822163751741,0.2527665554189355
+Allvideos/LTX/02486.mp4,a person is frying a prawn in a pan and then drain it and he is going to dip it in some liquids to get the final touch,0.5731310942578548,0.3708062532935184
+Allvideos/Text2Video-Zero/02570.mp4,A soft-boiled egg spins gently under the camera's close scrutiny.,0.5689521745859774,0.4637273845072897
+Allvideos/Wan2.1/02748.mp4,the person is standing in the middle of an office,0.7413713047515865,0.8275074653082735
+Allvideos/Allegro/01370.mp4,"A team of researchers setting up camp on the icy expanse of Antarctica, with penguins nearby.",0.7926017644327502,0.7677849991217284
+Allvideos/CogVideo/01023.mp4,"A musician in a black hoodie plays the piano, their long blonde hair cascading over their shoulders.",0.3841510602073982,0.4584577551378886
+Allvideos/CogVideo/01196.mp4,there is a glass without orange juice next to it,0.5036372078625599,0.1712629545055331
+Allvideos/Latte/02890.mp4,Autumn dry yellow grass swaying in the wind,0.8636433988546665,0.968909186720534
+Allvideos/LWM/01938.mp4,"A global view of the Earth as seen from the International Space Station, with the brilliant blue oceans and fluffy white clouds clearly visible against the deep blackness of space. The Earth's curvature is prominent, casting a gentle shadow on the lower half of the planet, while the distant stars and dark space form the backdrop of this awe-inspiring view.",0.0465872156013001,0.0804496750395222
+Allvideos/Hotshot-XL/01908.mp4,"A cheerful video of the phrase 'Happy Birthday!' written in colorful, festive letters on a birthday card, surrounded by balloons and confetti, celebrating a joyful occasion.",0.5876799257080947,0.6581767082381873
+Allvideos/ZeroScope/00097.mp4,a video of a propeller,0.0465872156013001,0.0804496750395222
+Allvideos/Text2Video-Zero/00855.mp4,a cartoon video of a spoon,0.5092091007583965,0.6191814509046197
+Allvideos/CogVideo/02255.mp4,a man talks and makes a v sign with his hand,0.4740752205540938,0.4025996838222379
+Allvideos/Animate/01713.mp4,"A bird flaps its wings rapidly, lifting off from the ground and flying upward.",0.6560903884847546,0.481117161426313
+Allvideos/Latte/01125.mp4,"An empty swing creaks in the wind, moving slowly in an abandoned playground, casting long shadows as the sun sets.",0.5234483826033122,0.7992271210258213
+Allvideos/VideoCrafter1/02806.mp4,"Backside view of woman butt in black leather skirt walking on street, close up, slow motion.",0.4720631481194861,0.2940453188125768
+Allvideos/Animate/00023.mp4,a video of a sneaker,0.7460145488314502,0.8802037590022836
+Allvideos/CogVideo/01592.mp4,"A polar bear is the king of a snow-covered kingdom, holding court in a palace made of shimmering ice and snowflakes.",0.3225506887478719,0.3430528719480063
+Allvideos/Wan2.1/00367.mp4,a video of an orange toaster,0.8585358303668162,0.7732302828034429
+Allvideos/LTX/02154.mp4,someone dressed up in a teddy bear outfit is dancing.,0.2682247330134654,0.7238714210433866
+Allvideos/Tune-A-Video/01480.mp4,a face video with a pinched nose and closed mouth,0.3005726667698499,0.3565782539961357
+Allvideos/NOVA/00284.mp4,a video of a yellow boat,0.7172264355362947,0.7582996662568068
+Allvideos/Latte/02739.mp4,painted chest with horses on it,0.9346850332765826,0.9696118039697876
+Allvideos/Text2Video-Zero/00204.mp4,a video of three sports balls,0.4245472837022133,0.3265413665905498
+Allvideos/Latte/00669.mp4,a video of a fabric model bicycle,0.4911004488469276,0.5123836290180924
+Allvideos/LTX/02138.mp4,a group of young men are posing in a stationary car.,0.3714595263891038,0.7117512734937643
+Allvideos/Allegro/02929.mp4,Flying counter clockwise around a large yacht,0.7436929267915183,0.4372035833479712
+Allvideos/NOVA/00588.mp4,a video of a circle pizza,0.8017334777898157,0.9091867205339892
+Allvideos/Text2Video-Zero/02053.mp4,a dog are flipping and riding a skateboard,0.5239127070112986,0.5705252063938171
+Allvideos/Animate/02843.mp4,City skyline and space needle sunrise time lapse.,0.7932208636433988,0.9553838046724048
+Allvideos/Animate/02651.mp4,a group of people are preparing for a sculpture contest,0.5259247794459062,0.8013349727735816
+Allvideos/Wan2.1/01219.mp4,there is no ball on the field. It has been put away.,0.6632100294072125,0.2207974705779026
+Allvideos/ModelScope/02961.mp4,Fashion portrait of two young girls in red neon light. slow motion.,0.4390961151524531,0.4633760758826629
+Allvideos/Animate/01907.mp4,"A heartfelt video of the phrase 'I love you' written in cursive on a handwritten note, placed next to a lit candle, creating an intimate and warm atmosphere.",0.2867977093329206,0.2459160372387142
+Allvideos/Allegro/00881.mp4,"a video of word ""FAMILY""",0.4030335861321776,0.1389425610398735
+Allvideos/Text2Video-Zero/00747.mp4,a video at the museum,0.4932672960841974,0.8283857368698402
+Allvideos/LWM/00740.mp4,a video at the hospital,0.2377340968890264,0.1115404883189882
+Allvideos/Pyramid/00546.mp4,a video of a brown dining table and a white suitcase,0.71397616468039,0.385912524152468
+Allvideos/Hotshot-XL/02600.mp4,A time lapse captured the city skyline and the majestic space needle at sunrise.,0.6907599442810711,0.6825926576497454
+Allvideos/Animate/02776.mp4,a train display in the center of a mall,0.6963318371769076,0.3694010187950114
+Allvideos/Animate/00101.mp4,a video of a bench and a sports ball,0.5418665841201052,0.7275601616019675
+Allvideos/Tune-A-Video/02516.mp4,the person talks and drives the gray truck down the street really fast,0.3346231233555177,0.2655893202178114
+Allvideos/Pyramid/01025.mp4,"A man in a gray hoodie plays basketball, his spiky blonde hair standing out against the court's bright lights.",0.7457049992261261,0.6355173019497629
+Allvideos/Text2Video-Zero/00580.mp4,a video of an oval donut,0.5553319919517103,0.6024942912348499
+Allvideos/Allegro/02487.mp4,here the person is boiling some food in water and then he is going to add something using a bowl,0.7275963473146573,0.487792025294221
+Allvideos/VideoCrafter1/02597.mp4,The crimson hues painted the horizon during the beach sunset.,0.2744157251199504,0.3100298612330933
+Allvideos/LWM/02374.mp4,"a garden salad on a white plate, there are fresh green carrots and tomotoes, the camera zooms into the salad",0.3163596966413867,0.3871421043386616
+Allvideos/Allegro/00402.mp4,a video of a tennis racket right of a spoon,0.3208481659185884,0.1991919901633585
+Allvideos/Animate/01000.mp4,"A woman in a red coat walks briskly down the street, her straight black hair gleaming in the sunlight.",0.4398699891657638,0.5092218513964518
+Allvideos/LTX/02150.mp4,a man covers his face with his hands.,0.4177371923850797,0.664675917793782
+Allvideos/Latte/01834.mp4,"a video of pink phrase ""Enjoy Your Day"" on a white cup.",0.3018108651911468,0.1262954505533111
+Allvideos/Allegro/01401.mp4,"Climbers nearing the summit of Mount Everest, battling harsh winds and thin air, with the snowy peak just ahead.",0.7616468039003249,0.7990514667135078
+Allvideos/LTX/01716.mp4,"A train accelerates forward along the tracks, then slows down as it curves left into the station.",0.2183872465562606,0.2935183558756367
+Allvideos/NOVA/01433.mp4,"The ancient city of Petra, with the Treasury carved into the rose-red rock, bathed in the warm glow of the morning sun.",0.7610277046896765,0.7839451958545582
+Allvideos/ModelScope/01393.mp4,"Tokyo Tower lit up at night, with bustling traffic flowing below and the neon city lights reflecting off glass buildings.",0.4366197183098592,0.7700685051818024
+Allvideos/Latte/01320.mp4,"Front view of a horse grazing in a field at sunrise, its mane flowing gently in the breeze.",0.5378424392508899,0.4164763744949938
+Allvideos/Animate/02781.mp4,a person reaching into a dish of beef and vegetables,0.7076303977712428,0.7133321623045846
+Allvideos/Hotshot-XL/01255.mp4,a driveway without any gates at the entrance.,0.5245318062219471,0.6987528543825752
+Allvideos/Latte/00546.mp4,a video of a brown dining table and a white suitcase,0.3338492493422071,0.2810468997013876
+Allvideos/NOVA/01450.mp4,"a face video with a happiness emotion, rosy cheeks",0.3870917814579786,0.7533813455120324
+Allvideos/LVDM/02474.mp4,a volcano erupting and then zombies fighting,0.3426714130939483,0.3102055155454067
+Allvideos/LTX/01350.mp4,Wide-angle view of a massive canyon with steep cliffs and a river flowing through the base.,0.5376876644482279,0.8693131916388548
+Allvideos/VideoCrafter2/00175.mp4,a video of a bowl and a skis,0.6009905587370376,0.8587739329000528
+Allvideos/Text2Video-Zero/00726.mp4,a video of a stone toilet,0.5014703606252902,0.3080976637976463
+Allvideos/VideoCrafter1/00255.mp4,a video of two sandwichs,0.6053242532115771,0.4879676796065343
+Allvideos/CogVideo/01778.mp4,a video of two white dog swimming in a triangle swimming pool,0.317907444668008,0.4435271385912524
+Allvideos/VideoCrafter2/02460.mp4,a camera moves toward and zooms in on a housecat outdoors,0.6680080482897384,0.5945898471807483
+Allvideos/Animate/02060.mp4,a dolphin is in the water and a cat is leaning into the water to get closer.,0.4748490945674044,0.5561215527841209
+Allvideos/Animate/00561.mp4,a video of a black car and a green parking meter,0.761492029097663,0.7558405058844195
+Allvideos/LWM/00300.mp4,a video of a red vase,0.5260795542485683,0.6630950289829616
+Allvideos/Animate/02847.mp4,Close up of burning incense with smoke at a temple.,0.5519269462931434,0.7261549271034605
+Allvideos/Tune-A-Video/01690.mp4,"A soccer ball rolls right across the field, gently curving toward the goal.",0.3058350100603621,0.3391884770771122
+Allvideos/LWM/00006.mp4,a video of a suitcase,0.3008822163751741,0.4152467943088003
+Allvideos/Animate/00100.mp4,a video of a submarine,0.5081256771397616,0.4937642719128756
+Allvideos/VideoCrafter2/01425.mp4,"Victoria Falls cascading down in a massive sheet of water, sending mist into the air and creating a rainbow.",0.761492029097663,0.84401897066573
+Allvideos/LVDM/01591.mp4,"A rabbit is a professional pilot, flying a hot air balloon through a swirling vortex of clouds, carrying tourists from a fantasy realm.",0.254295000773874,0.2808712453890743
+Allvideos/Lavie/00394.mp4,a video of a cake below a baseball bat,0.5915492957746479,0.2485508519234147
+Allvideos/Allegro/00277.mp4,a video of four frisbees,0.4646339575917041,0.2634814684700509
+Allvideos/LTX/00251.mp4,a video of four broccolis,0.1258319145643089,0.234322852626032
+Allvideos/Hotshot-XL/02507.mp4,the big sea stars are moving so fast underwater,0.6393747097972451,0.7979975408396276
+Allvideos/ModelScope/01833.mp4,"a video of blue word ""Congratulations"" on a red kite",0.2883454573595419,0.1262954505533111
+Allvideos/Hotshot-XL/00177.mp4,a video of a computer keyboard and a cell phone,0.391115926327194,0.2668189004040049
+Allvideos/CogVideo/01337.mp4,"High-angle view of a crowded city square, with people sitting at outdoor cafes and street performers entertaining passersby.",0.2662126605788578,0.6525557702441597
+Allvideos/ZeroScope/01910.mp4,"A video of a person brushing their teeth with a toothbrush in a bright, clean bathroom, with toothpaste foam visible on the bristles and a mirror reflecting their face.",0.4924934220708868,0.5835236255050062
+Allvideos/VideoCrafter2/01876.mp4,"A video of a cute pink car parked under a tree, the sun glistening off its shiny surface, with soft shadows of the branches casting over it.",0.4612289119331372,0.725979272791147
+Allvideos/Animate/00587.mp4,a video of a cone traffic light,0.6890574214517877,0.3263657122782365
+Allvideos/Hotshot-XL/01043.mp4,"A doctor in a blue surgical mask and scrubs walks through the ICU, their short dark brown hair neatly hidden under a cap.",0.6005262343290512,0.7979975408396276
+Allvideos/Tune-A-Video/01401.mp4,"Climbers nearing the summit of Mount Everest, battling harsh winds and thin air, with the snowy peak just ahead.",0.3833771861940876,0.4956964693483226
+Allvideos/Text2Video-Zero/00576.mp4,a video of a cylinder backpack,0.5855130784708249,0.7697171965571754
+Allvideos/ZeroScope/00993.mp4,"A woman in a white dress stands in a sunlit garden. Her yellow, curly hair is loosely gathered in a low bun, with a few strands softly framing her face.",0.5692617241913017,0.5245037765677149
+Allvideos/LWM/01207.mp4,a city intersection without cars,0.2655935613682092,0.15492710346039
+Allvideos/ZeroScope/02435.mp4,smoke is coming out of a mountain,0.0948769540318835,0.1868961883014228
+Allvideos/Lavie/02379.mp4,a woman holds a baby in the air,0.7124284166537688,0.588617600562094
+Allvideos/NOVA/01666.mp4,Paint droplets slide downward in slow motion on a tilted canvas.,0.5254604550379198,0.7442473212717374
+Allvideos/Text2Video-Zero/02021.mp4,A bird is flying backwards.,0.5838105556415415,0.2961531705603373
+Allvideos/Tune-A-Video/02437.mp4,the big black vehicle which resembles a tractor is moving away from it s carrier,0.2697724810400866,0.3439311435095732
+Allvideos/ModelScope/01812.mp4,a watercolor video of a blue lake below a yellow tree,0.5189599133261106,0.7528543825750923
+Allvideos/Allegro/02414.mp4,two boy wrestling on a team,0.5737501934685033,0.697698928508695
+Allvideos/NOVA/00219.mp4,a video of two trains,0.4870763039777124,0.5382048129281574
+Allvideos/LVDM/02888.mp4,A red yellow gradient of a bright fire color changes slowly and cyclically. hd smooth seamless looped abstract animation.,0.3514935768456895,0.4020727208852977
+Allvideos/LTX/01410.mp4,"Cleopatra in a lavish Egyptian palace, surrounded by her attendants, holding a golden scepter and speaking to foreign diplomats.",0.5915492957746479,0.6462322150008785
+Allvideos/VideoCrafter1/02561.mp4,Time-lapse of delicate daffodils opening their yellow petals.,0.4893979260176443,0.5559458984718076
+Allvideos/Text2Video-Zero/02633.mp4,A construction worker finishes laying bricks and then cleans up the area.,0.4451323324562761,0.5903741436852276
+Allvideos/VideoCrafter2/01419.mp4,"The intricate facade of the Sagrada Familia cathedral in Barcelona, bathed in the warm afternoon sunlight.",0.5047206314811948,0.7862287019146319
+Allvideos/ZeroScope/00767.mp4,a video of in the alley,0.0465872156013001,0.0804496750395222
+Allvideos/LWM/01375.mp4,The early morning light casting long shadows over the stone temples of Angkor Wat in Cambodia.,0.0967342516638291,0.1117161426313016
+Allvideos/LVDM/01466.mp4,a face video with green eyes and green hair,0.284940411700975,0.3665905497979976
+Allvideos/ZeroScope/02807.mp4,"Needle mesotherapy in beauty spa salon or clinic. cosmetics been injected to woman's face, close up portrait",0.3516483516483516,0.649393992622519
+Allvideos/Wan2.1/02506.mp4,a boat slowly travels down a river through a jungle,0.7933756384460611,0.8733532408220622
+Allvideos/VideoCrafter1/00099.mp4,a video of an escalator,0.4186658412010524,0.7238714210433866
+Allvideos/Text2Video-Zero/02526.mp4,"The white van is parked by the roadside, and a delivery person steps out.",0.5030181086519114,0.3542947479360618
+Allvideos/Text2Video-Zero/01543.mp4,"a face video with a neutral emotion, small eyes, closed mouth, straight hair, and pale skin",0.5810246091936233,0.5984542420516423
+Allvideos/Lavie/02637.mp4,two men playing musical instruments in a city square,0.9018727751122116,0.953627261549271
+Allvideos/ModelScope/02023.mp4,A leave is flying towards the tree from the ground.,0.3254914099984523,0.3091515896715264
+Allvideos/LTX/00655.mp4,a video of a metallic baseball bat,0.1790744466800805,0.1247145617424907
+Allvideos/NOVA/02797.mp4,Video of snow falling,0.71397616468039,0.8485859827858775
+Allvideos/Latte/00688.mp4,a video of a metallic dining table,0.8441417737192386,0.9098893377832428
+Allvideos/Pyramid/02291.mp4,a fire is burning,0.7207862559975236,0.9386966450026348
+Allvideos/VideoCrafter2/00193.mp4,a video of a microwave and a bench,0.6567094876954032,0.5529597751624803
+Allvideos/Pyramid/01345.mp4,"Side view of a high-speed train passing through the countryside, with fields stretching out on either side.",0.7583965330444203,0.3832777094677674
+Allvideos/VideoCrafter1/01839.mp4,a video of five triangular trees and two cylindrical bottles.,0.4061290821854202,0.3102055155454067
+Allvideos/LTX/00988.mp4,a video of people washing an apple,0.3504101532270546,0.5213419989460741
+Allvideos/Animate/00119.mp4,a video of a couch and a horse,0.7955424856833309,0.9081327946601092
+Allvideos/Tune-A-Video/01496.mp4,a face video with a happiness emotion and mouth slightly open,0.514780993654233,0.3664148954856843
+Allvideos/LWM/01086.mp4,"A boy in a blue postman uniform walks through a residential neighborhood, his short black hair peeking out from under his cap as he delivers letters.",0.0625290202754991,0.095204637273845
+Allvideos/Hotshot-XL/01803.mp4,a video of people lying on a black metallic irregular bench,0.4974462157560749,0.8115229228877571
+Allvideos/LTX/00285.mp4,a video of a blue umbrella,0.1979569726048599,0.236255050061479
+Allvideos/ModelScope/01018.mp4,"A man in a gray sweater sits by the fireplace, his curly black hair slightly tousled.",0.3493267296084197,0.6462322150008785
+Allvideos/LVDM/02423.mp4,there are two skiers talking in snow mountain,0.3756384460609813,0.5877393290005269
+Allvideos/Hotshot-XL/00401.mp4,a video of a hair drier below an elephant,0.6486611979569725,0.7878095907254523
+Allvideos/VideoCrafter2/02058.mp4,a man is hitting a woman across the parking lot.,0.5288655006964866,0.7092921131213772
+Allvideos/ZeroScope/01727.mp4,"A hawk circles upward, soaring higher before diving downward to catch a rabbit.",0.3205386163132642,0.2966801334972773
+Allvideos/ZeroScope/00776.mp4,a video of in the zoo,0.3327658257235722,0.6485157210609521
+Allvideos/Tune-A-Video/02515.mp4,a man rowing a kayak is shown in slow motion,0.4202135892276737,0.4756718777445987
+Allvideos/VideoCrafter1/02795.mp4,Ducks swimming in water,0.6141464169633184,0.8464781310381171
+Allvideos/NOVA/00271.mp4,a video of two hair driers,0.4641696331837177,0.231512383629018
+Allvideos/VideoCrafter2/00474.mp4,a video of a purple wine glass and a black apple,0.6599597585513078,0.7384507289653963
+Allvideos/VideoCrafter2/00583.mp4,a video of a star couch,0.5530103699117783,0.3260144036536097
+Allvideos/Tune-A-Video/00110.mp4,a video of a toothbrush and a carrot,0.3188360934839808,0.3541190936237485
+Allvideos/VideoCrafter1/01377.mp4,"Moai statues at sunset on Easter Island, with the silhouette of the statues against the colorful sky.",0.539080637672187,0.646056560688565
+Allvideos/ZeroScope/00616.mp4,a video of a cylinder traffic light,0.0606717226435536,0.0804496750395222
+Allvideos/Hotshot-XL/01759.mp4,Side view of Mount Everest.,0.7573131094257856,0.8181977867556649
+Allvideos/LTX/00946.mp4,a video of people eating an apple,0.1996594954341433,0.5317056033725629
+Allvideos/Lavie/01101.mp4,"An abandoned house with broken windows, ivy creeping up the walls, and a single wilted flower on the doorstep, symbolizing loneliness.",0.4884692772016716,0.631301598454242
+Allvideos/LWM/01628.mp4,A dragon is hosting a cooking show in a kitchen.,0.2214827426095031,0.3520112418759881
+Allvideos/Text2Video-Zero/00716.mp4,a video of a ceramics bottle,0.5697260485992881,0.7707711224310557
+Allvideos/Allegro/00647.mp4,a video of a stone model car,0.5410927101067946,0.4967503952222027
+Allvideos/Allegro/01084.mp4,"A man in a green delivery driver uniform loads boxes into a van, his medium-length black hair slightly tousled as he moves efficiently.",0.558737037610277,0.7691902336202356
+Allvideos/Wan2.1/01619.mp4,"A jaguar is an elite pilot, racing through the sky in a jet-powered chariot, leaving trails of light behind it as it speeds through clouds.",0.5225197337873394,0.2589144563499034
+Allvideos/LWM/01540.mp4,"a face video with an anger emotion, narrow eyes, tight mouth, flared nose, furrowed eyebrows, and tan skin",0.0465872156013001,0.0804496750395222
+Allvideos/Animate/01217.mp4,a bird is not flying in the sky. It is perched on a branch.,0.440179538771088,0.1268224134902512
+Allvideos/VideoCrafter2/02804.mp4,Close up of doctor hands using laptop at medical office with stethoscope in the foreground,0.7071660733632564,0.8217108730019324
+Allvideos/CogVideo/02316.mp4,overhead view as pingpong players compete on the table,0.4832069339111592,0.6690672756016162
+Allvideos/Hotshot-XL/01740.mp4,"A diver plunges downward into the pool, cutting through the water smoothly.",0.2903575297941494,0.3585104514315827
+Allvideos/LVDM/02909.mp4,Unexpanded white peony flower bud covered with morning dew water drops move in wind.,0.3675901563225507,0.7521517653258387
+Allvideos/Lavie/01458.mp4,a face video with thin eyebrows and a neutral emotion,0.3564463705308776,0.3759002283506061
+Allvideos/Animate/02508.mp4,a military vehicle is driving fast across the desert,0.8401176288500233,0.9541542244862112
+Allvideos/LVDM/00151.mp4,a video of a tv and a carrot,0.5477480266212661,0.8594765501493061
+Allvideos/VideoCrafter1/01062.mp4,"A soldier in a green combat uniform crouches behind cover, their short black hair barely visible under their helmet.",0.4078316050147036,0.7059546811874232
+Allvideos/Hotshot-XL/01361.mp4,"A mysterious fog rolling over Stonehenge at sunrise, with ancient stones looming out of the mist.",0.581798483206934,0.7841208501668717
+Allvideos/Wan2.1/00445.mp4,a video of a zebra below a computer keyboard,0.6817830057266676,0.3272439838398033
+Allvideos/Animate/00468.mp4,a video of a cell phone right of a chair,0.3514935768456895,0.2144739153346215
+Allvideos/CogVideo/02880.mp4,"A blue wave of fire grows into a large flame and bright sparks on a shiny surface. closeup. slow motion, high speed camera.",0.5542485683330755,0.5241524679430881
+Allvideos/Text2Video-Zero/00734.mp4,a video in the kitchen,0.3963782696177062,0.7825399613560513
+Allvideos/LWM/00505.mp4,a video of a white handbag and a red giraffe,0.0944126296238972,0.1264711048656244
+Allvideos/Lavie/01758.mp4,Low-angle view of the Alhambra.,0.6633648042098746,0.8145090461970841
+Allvideos/LTX/01145.mp4,"A person slams a fist on the table, their face contorted with anger, eyes glaring fiercely as they express their frustration.",0.3213124903265748,0.4493237308975936
+Allvideos/VideoCrafter2/01206.mp4,a fish without eyes,0.5369137904349172,0.1700333743193395
+Allvideos/ModelScope/01775.mp4,"A man in a blue shirt and tie paces nervously back and forth, his short black hair disheveled as he checks his phone repeatedly, his face etched with worry.",0.2686890574214517,0.7121025821183912
+Allvideos/LVDM/00946.mp4,a video of people eating an apple,0.3183717690759944,0.7112243105568242
+Allvideos/Text2Video-Zero/01343.mp4,"Low-angle view of a towering waterfall cascading down a rocky cliff, with mist rising in the air.",0.5200433369447455,0.7842965044791849
+Allvideos/Allegro/00786.mp4,a video in the store,0.40102151369757,0.1245389074301774
+Allvideos/Hotshot-XL/01811.mp4,a watercolor video of a purple kite above a pink flower,0.3926636743538151,0.3268926752151766
+Allvideos/Hotshot-XL/01125.mp4,"An empty swing creaks in the wind, moving slowly in an abandoned playground, casting long shadows as the sun sets.",0.6780684104627767,0.7992271210258213
+Allvideos/Tune-A-Video/01371.mp4,"The majestic Alhambra at sunset, with the intricate designs of the palace walls illuminated by the golden light.",0.3504101532270546,0.5900228350606008
+Allvideos/ZeroScope/00398.mp4,a video of a tv remote left of an umbrella,0.2559975236031574,0.2485508519234147
+Allvideos/Allegro/02151.mp4,"a woman in a red top is singing into a microphone, then lowers it",0.7616468039003249,0.6952397681363078
+Allvideos/Tune-A-Video/00655.mp4,a video of a metallic baseball bat,0.5212815353660424,0.7228174951695066
+Allvideos/Latte/00566.mp4,a video of a red clock and a black cell phone,0.3155858226280761,0.2647110486562445
+Allvideos/VideoCrafter2/02611.mp4,"The solar eclipse stood frozen in a static view, a rare celestial occurrence.",0.5969664138678223,0.7821886527314247
+Allvideos/Latte/02821.mp4,Aerial view of clouds of smoke and steam coming from power station,0.7068565237579323,0.6495696469348324
+Allvideos/Allegro/01357.mp4,"A jaguar sitting on the ancient steps of Machu Picchu, overlooking the misty valley.",0.661352731775267,0.7370454944668892
+Allvideos/LWM/02255.mp4,a man talks and makes a v sign with his hand,0.5200433369447455,0.4821710873001932
+Allvideos/ZeroScope/00547.mp4,a video of an orange donut and a yellow stop sign,0.0465872156013001,0.0804496750395222
+Allvideos/Lavie/00507.mp4,a video of a pink handbag and a black scissors,0.5884537997214054,0.3562269453715089
+Allvideos/LVDM/02976.mp4,Abstract white smoke in slow motion.,0.8096269927255844,0.8942561039873529
+Allvideos/LVDM/00798.mp4,a cartoon video of a pizza,0.5076613527317753,0.8535043035306517
+Allvideos/Lavie/01666.mp4,Paint droplets slide downward in slow motion on a tilted canvas.,0.2867977093329206,0.2808712453890743
+Allvideos/LWM/02013.mp4,A green shark is swimming under the water.,0.3496362792137441,0.409801510627086
+Allvideos/LTX/01780.mp4,a video of three black cats in a rectangle garden,0.2648196873548986,0.2522395924819955
+Allvideos/CogVideo/00039.mp4,a video of a cucumber,0.5584274880049528,0.58633409450202
+Allvideos/VideoCrafter1/02144.mp4,a large crowd of young people are cheering at a concert.,0.3956043956043956,0.7835938872299316
+Allvideos/VideoCrafter2/00767.mp4,a video of in the alley,0.4039622349481505,0.2648867029685579
+Allvideos/Latte/01720.mp4,"A boat turns left, its rudder cutting through the water as it navigates the lake.",0.3864726822473301,0.2578605304760231
+Allvideos/ModelScope/01756.mp4,Low-angle view of Mount Fuji.,0.4507042253521126,0.8313718601791674
+Allvideos/Latte/01912.mp4,"A video of a teacher explaining a concept to a student in a classroom, with the teacher pointing at a blackboard and the student taking notes attentively.",0.5067327039158025,0.4324609169155103
+Allvideos/Latte/01674.mp4,Ski lift chairs ascend the mountain while empty chairs descend the opposite cable.,0.4545735954186658,0.5216933075707009
+Allvideos/VideoCrafter1/00982.mp4,a video of people jumping a car,0.3024299644017953,0.5591076760934482
+Allvideos/LWM/01657.mp4,Fireworks explode outward in radial bursts against a night sky.,0.6056338028169015,0.8180221324433514
+Allvideos/Allegro/00285.mp4,a video of a blue umbrella,0.7430738275808699,0.8150360091340242
+Allvideos/ModelScope/00902.mp4,"a video of phrase ""Make it happen""",0.2609503172883454,0.2952748989987704
+Allvideos/Text2Video-Zero/01651.mp4,A paper airplane loops in a perfect circle through a classroom.,0.3234793375638445,0.3225013174073424
+Allvideos/Wan2.1/00285.mp4,a video of a blue umbrella,0.7944590620646959,0.8299666256806606
+Allvideos/Pyramid/00213.mp4,a video of three cups,0.930351338802043,0.953978570173898
+Allvideos/LTX/01756.mp4,Low-angle view of Mount Fuji.,0.5370685652375794,0.2585631477252767
+Allvideos/LVDM/00723.mp4,a video of a metallic chair,0.3146571738121033,0.3247848234674161
+Allvideos/ModelScope/01346.mp4,"First-person view of a person scuba diving in clear waters, surrounded by schools of fish and colorful coral.",0.352112676056338,0.5742139469523977
+Allvideos/LTX/00091.mp4,a video of a yo-yo,0.1136047051540009,0.096609871772352
+Allvideos/Allegro/01086.mp4,"A boy in a blue postman uniform walks through a residential neighborhood, his short black hair peeking out from under his cap as he delivers letters.",0.6387556105865966,0.7063059898120498
+Allvideos/VideoCrafter1/02279.mp4,a man is driving,0.4186658412010524,0.2316880379413315
+Allvideos/NOVA/00830.mp4,an oil painting video of a toothbrush,0.5742145178764897,0.6154927103460391
+Allvideos/Animate/02318.mp4,a skiin video is displayed filmed from the first person perspective of the skier,0.532889645565702,0.849815562972071
+Allvideos/NOVA/02606.mp4,The coastline transformed into a canvas of fiery colors during the beach sunset.,0.7082494969818913,0.614087475847532
+Allvideos/Lavie/01566.mp4,"A group of rabbits is hosting a picnic in a floating meadow, surrounded by fluffy clouds.",0.4471444048908837,0.659406288424381
+Allvideos/Tune-A-Video/02860.mp4,Springtime driving a car through the countryside. view back from the side of a car.,0.5318062219470671,0.3290005269629369
+Allvideos/Tune-A-Video/01234.mp4,there are no fruits in the basket. Only vegetables are there.,0.2217922922148274,0.181275250307395
+Allvideos/LVDM/00695.mp4,a video of a glass couch,0.3233245627611825,0.2954505533110838
+Allvideos/LVDM/02160.mp4,a man is sitting on a bed and rubbing his face,0.2368054480730536,0.3968030915158967
+Allvideos/VideoCrafter2/01911.mp4,"A video of two people warmly greeting each other with a handshake and smiling in a cozy living room, with soft light filtering through the window and an inviting atmosphere.",0.5099829747717072,0.7549622343228528
+Allvideos/Tune-A-Video/00296.mp4,a video of a yellow tv remote,0.3157405974307382,0.3718601791673985
+Allvideos/Lavie/00843.mp4,a watercolor video of a handbag,0.7755765361399164,0.8768663270683297
+Allvideos/LTX/02400.mp4,a game video of cars moving fast on road sound horn  displaying on screen,0.2682247330134654,0.3102055155454067
+Allvideos/Text2Video-Zero/00215.mp4,a video of three sinks,0.321467265129237,0.2821008255752679
+Allvideos/Hotshot-XL/02180.mp4,a man is looking at a bird and acting crazy,0.3330753753288965,0.7700685051818024
+Allvideos/ZeroScope/01923.mp4,"A rainy street stretches out, its wet pavement reflecting the dim streetlights above. A solitary bench stands beneath a flickering lamp, its surface empty and inviting, yet abandoned. A lone bird perches on the edge, its feathers ruffled, staring despondently into the downpour.",0.2191611205695712,0.2460916915510276
+Allvideos/Allegro/00294.mp4,a video of a red zebra,0.7432286023835319,0.7386263832777095
+Allvideos/Pyramid/01864.mp4,"A video of a wooden bench placed beside a grassy field, with a bright orange sports ball resting on the ground next to it. The sun is setting in the distance, casting a golden hue across the scene.",0.7467884228447609,0.787106973476199
+Allvideos/LWM/02638.mp4,the bridge of a river being viewed from a cable,0.2671413093948305,0.5401370103636044

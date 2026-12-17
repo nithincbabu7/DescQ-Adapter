@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+__marimo__/
+
+# Environments, editors and system files
+.env
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+
+# Downloaded and trained weights (keep the download script)
+/checkpoint/*
+!/checkpoint/download.sh
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Precomputed features and descriptions
+/precomputed_data/
+
+# Training and evaluation outputs
+/results/
+/QualiVision/logs/
+/QualiVision/models/
+/QualiVision/data/
+*.log
+/scores.json
+
+# Archives
+*.tar
+*.tar.gz
+*.zip
+
+# Keep the MA-LMM figures and example video
+!/MA-LMM/**/*.png
+!/MA-LMM/example/video.mp4
+
+# Private notes
+/README_local.md

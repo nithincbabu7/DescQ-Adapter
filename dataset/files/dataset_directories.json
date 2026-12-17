@@ -1,0 +1,8 @@
+{
+    "TaobaoVD-GC": "./datasets/TaobaoVD-GC/",
+    "T2VQA-DB": "./datasets/T2VQA-DB/",
+    "CRAVE-DB": "./datasets/CRAVE-DB/",
+    "DynamicEval_FA": "./datasets/DynamicEval/",
+    "VideoFeedback": "./datasets/VideoFeedback/",
+    "AIGVE-60K": "./datasets/AIGVE-60K/"
+}
